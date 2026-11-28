@@ -5366,13 +5366,13 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-11-28,Valparaíso,Diésel,1487.03,1452,1794,213
 2026-11-28,Valparaíso,Kerosene,1405.95,1079,1439,121
 2026-11-28,Valparaíso,Gasolina 95,1618.05,1557,1672,208
-2026-11-28,Valparaíso,Gasolina 97,1663.69,1599,1977,195
+2026-11-28,Valparaíso,Gasolina 97,1663.68,1599,1977,195
 2026-11-28,Del Libertador Gral. Bernardo O’Higgins,GLP,678.25,620,740,4
-2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Gasolina 93,1596.61,1256,1646,131
-2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Gasolina 97,1663.88,1336,1707,104
-2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Diésel,1512.34,1121,1659,130
-2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Kerosene,1428.95,1015,1518,76
-2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Gasolina 95,1629.92,1296,1692,129
+2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Gasolina 93,1599.31,1461,1646,131
+2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Gasolina 97,1667.14,1517,1707,104
+2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Diésel,1515.41,1231,1659,130
+2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Kerosene,1434.47,1103,1518,75
+2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Gasolina 95,1632.62,1492,1692,129
 2026-11-28,Del Maule,GLP,697.5,625,769,6
 2026-11-28,Del Maule,Gasolina 93,1583.28,1513,1654,164
 2026-11-28,Del Maule,Gasolina 97,1655.19,1622,1692,108
@@ -5380,7 +5380,7 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-11-28,Del Maule,Gasolina 95,1615.53,1549,1674,163
 2026-11-28,Del Maule,Kerosene,1400.54,1074,1480,94
 2026-11-28,Del Biobío,GLP,755.25,690,818,4
-2026-11-28,Del Biobío,Kerosene,1395.58,1058,1455,95
+2026-11-28,Del Biobío,Kerosene,1396.14,1058,1455,95
 2026-11-28,Del Biobío,Gasolina 93,1573.39,1209,1637,179
 2026-11-28,Del Biobío,Gasolina 95,1610.87,1566,1654,176
 2026-11-28,Del Biobío,Gasolina 97,1646.12,1601,1673,162
@@ -5410,11 +5410,11 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-11-28,Magallanes y de la Antártica Chilena,GLP,601,601,601,1
 2026-11-28,Metropolitana de Santiago,GLP,717.4,590,795,15
 2026-11-28,Metropolitana de Santiago,GNC,952.5,899,1091,4
-2026-11-28,Metropolitana de Santiago,Gasolina 93,1542.11,1402,1631,598
-2026-11-28,Metropolitana de Santiago,Gasolina 97,1638.73,1487,1737,563
+2026-11-28,Metropolitana de Santiago,Gasolina 93,1542.09,1402,1631,598
+2026-11-28,Metropolitana de Santiago,Gasolina 97,1638.71,1487,1737,563
 2026-11-28,Metropolitana de Santiago,Diésel,1462.71,1249,1664,605
 2026-11-28,Metropolitana de Santiago,Kerosene,1407.97,1000,1573,396
-2026-11-28,Metropolitana de Santiago,Gasolina 95,1587.68,1434,1682,601
+2026-11-28,Metropolitana de Santiago,Gasolina 95,1587.66,1434,1682,601
 2026-11-28,De los Ríos,GLP,861,861,861,1
 2026-11-28,De los Ríos,Gasolina 93,1632.79,1608,1899,53
 2026-11-28,De los Ríos,Gasolina 97,1691.47,1671,1712,47

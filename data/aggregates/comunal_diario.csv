@@ -83940,7 +83940,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-11-28,Valparaíso,Limache,Gasolina 95,1625.18,1603,1663,11
 2026-11-28,Valparaíso,Limache,Gasolina 97,1669.36,1645,1702,11
 2026-11-28,Valparaíso,Valparaíso,Gasolina 93,1540.36,1513,1585,33
-2026-11-28,Valparaíso,Valparaíso,Gasolina 97,1644.83,1610,1674,29
+2026-11-28,Valparaíso,Valparaíso,Gasolina 97,1644.76,1610,1674,29
 2026-11-28,Valparaíso,Valparaíso,Diésel,1469.85,1453,1489,33
 2026-11-28,Valparaíso,Valparaíso,Gasolina 95,1590.78,1566,1631,32
 2026-11-28,Valparaíso,Valparaíso,Kerosene,1401.29,1317,1425,14
@@ -84128,11 +84128,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Coltauco,Diésel,1520,1520,1520,1
 2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Coltauco,Kerosene,1457,1457,1457,1
 2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Coltauco,Gasolina 95,1644,1644,1644,1
-2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Doñihue,Gasolina 93,1433,1256,1610,2
-2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Doñihue,Gasolina 97,1506,1336,1676,2
-2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Doñihue,Diésel,1320.5,1121,1520,2
-2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Doñihue,Kerosene,1236,1015,1457,2
-2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Doñihue,Gasolina 95,1470,1296,1644,2
+2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Doñihue,Gasolina 93,1610,1610,1610,2
+2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Doñihue,Gasolina 97,1676,1676,1676,2
+2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Doñihue,Diésel,1520,1520,1520,2
+2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Doñihue,Kerosene,1457,1457,1457,1
+2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Doñihue,Gasolina 95,1644,1644,1644,2
 2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Graneros,Gasolina 93,1599,1594,1604,2
 2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Graneros,Gasolina 97,1671,1671,1671,1
 2026-11-28,Del Libertador Gral. Bernardo O’Higgins,Graneros,Diésel,1499.5,1492,1507,2
@@ -84515,7 +84515,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-11-28,Del Biobío,Yumbel,Gasolina 93,1593,1593,1593,2
 2026-11-28,Del Biobío,Yumbel,Gasolina 97,1665,1665,1665,2
 2026-11-28,Del Biobío,Yumbel,Diésel,1488,1488,1488,2
-2026-11-28,Del Biobío,Yumbel,Kerosene,1373,1373,1373,1
+2026-11-28,Del Biobío,Yumbel,Kerosene,1426,1426,1426,1
 2026-11-28,Del Biobío,Yumbel,Gasolina 95,1618,1618,1618,1
 2026-11-28,Del Biobío,Hualqui,Diésel,1528.5,1477,1580,2
 2026-11-28,Del Biobío,Hualqui,Gasolina 95,1609,1601,1617,2
@@ -84979,10 +84979,10 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-11-28,Metropolitana de Santiago,Quilicura,Diésel,1452.44,1431,1589,16
 2026-11-28,Metropolitana de Santiago,Quilicura,Kerosene,1394.45,1090,1443,11
 2026-11-28,Metropolitana de Santiago,Quilicura,Gasolina 95,1597.67,1578,1650,15
-2026-11-28,Metropolitana de Santiago,Quinta Normal,Gasolina 93,1500.07,1472,1525,14
-2026-11-28,Metropolitana de Santiago,Quinta Normal,Gasolina 97,1576.46,1539,1608,13
+2026-11-28,Metropolitana de Santiago,Quinta Normal,Gasolina 93,1499.64,1470,1525,14
+2026-11-28,Metropolitana de Santiago,Quinta Normal,Gasolina 97,1576,1539,1608,13
 2026-11-28,Metropolitana de Santiago,Quinta Normal,Diésel,1445.6,1425,1469,15
-2026-11-28,Metropolitana de Santiago,Quinta Normal,Gasolina 95,1539.21,1514,1566,14
+2026-11-28,Metropolitana de Santiago,Quinta Normal,Gasolina 95,1538.79,1511,1566,14
 2026-11-28,Metropolitana de Santiago,Quinta Normal,Kerosene,1415.55,1357,1450,11
 2026-11-28,Metropolitana de Santiago,Recoleta,Gasolina 93,1508.25,1488,1531,12
 2026-11-28,Metropolitana de Santiago,Recoleta,Gasolina 97,1597.8,1579,1616,10
@@ -85043,11 +85043,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-11-28,Metropolitana de Santiago,Tiltil,Diésel,1481,1481,1481,2
 2026-11-28,Metropolitana de Santiago,Tiltil,Kerosene,1444,1444,1444,1
 2026-11-28,Metropolitana de Santiago,Tiltil,Gasolina 95,1625,1625,1625,2
-2026-11-28,Metropolitana de Santiago,San Bernardo,Gasolina 93,1534.79,1476,1595,34
-2026-11-28,Metropolitana de Santiago,San Bernardo,Gasolina 97,1629.15,1558,1694,33
+2026-11-28,Metropolitana de Santiago,San Bernardo,Gasolina 93,1534.62,1470,1595,34
+2026-11-28,Metropolitana de Santiago,San Bernardo,Gasolina 97,1628.97,1552,1694,33
 2026-11-28,Metropolitana de Santiago,San Bernardo,Diésel,1441.83,1421,1466,35
-2026-11-28,Metropolitana de Santiago,San Bernardo,Kerosene,1425.11,1383,1443,18
-2026-11-28,Metropolitana de Santiago,San Bernardo,Gasolina 95,1585.32,1517,1644,34
+2026-11-28,Metropolitana de Santiago,San Bernardo,Kerosene,1425.22,1383,1443,18
+2026-11-28,Metropolitana de Santiago,San Bernardo,Gasolina 95,1585.15,1511,1644,34
 2026-11-28,Metropolitana de Santiago,Buin,Gasolina 93,1588.3,1576,1594,10
 2026-11-28,Metropolitana de Santiago,Buin,Gasolina 97,1687.4,1674,1694,10
 2026-11-28,Metropolitana de Santiago,Buin,Diésel,1492.3,1444,1504,10
