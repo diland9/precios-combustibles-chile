@@ -26418,7 +26418,7 @@ fecha,marca,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-11-29,COPEC,Diésel,1497.22,1368,1799,790
 2026-11-29,COPEC,Gasolina 95,1624.85,1506,1864,776
 2026-11-29,COPEC,Kerosene,1434,1058,1610,522
-2026-11-29,Sin Bandera,Diésel,1510.81,1436,1797,69
+2026-11-29,Sin Bandera,Diésel,1509.39,1436,1797,69
 2026-11-29,SIN BANDERA,Diésel,1503,1477,1525,5
 2026-11-29,SERVITRUCK,Diésel,1547,1547,1547,1
 2026-11-29,ARAMCO,Gasolina 93,1591.69,1402,1869,383
@@ -26440,10 +26440,10 @@ fecha,marca,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-11-29,APM,Gasolina 93,1587.33,1525,1649,3
 2026-11-29,APM,Diésel,1489,1429,1549,3
 2026-11-29,APM,Gasolina 95,1632.33,1573,1685,3
-2026-11-29,Sin Bandera,Gasolina 93,1604.8,1491,1959,61
+2026-11-29,Sin Bandera,Gasolina 93,1604.95,1491,1959,61
 2026-11-29,VIVA COMBUSTIBLES,Gasolina 93,1561,1488,1634,2
 2026-11-29,VIVA COMBUSTIBLES,Diésel,1490.5,1447,1534,2
-2026-11-29,Sin Bandera,Gasolina 95,1629.53,1522,1933,60
+2026-11-29,Sin Bandera,Gasolina 95,1629.65,1522,1933,60
 2026-11-29,Ruta V45,Gasolina 93,1632,1632,1632,1
 2026-11-29,Ruta V45,Diésel,1536,1536,1536,1
 2026-11-29,Ruta V45,Gasolina 95,1666,1666,1666,1
@@ -26488,7 +26488,7 @@ fecha,marca,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-11-29,Del Sol Combustibles,Gasolina 95,1610.5,1564,1648,4
 2026-11-29,Del Sol Combustibles,Diésel,1471.5,1451,1497,4
 2026-11-29,Del Sol Combustibles,Kerosene,1382.25,1317,1431,4
-2026-11-29,Sin Bandera,Gasolina 97,1672.9,1641,1755,20
+2026-11-29,Sin Bandera,Gasolina 97,1673.65,1641,1755,20
 2026-11-29,GULF,GLP,620,620,620,1
 2026-11-29,Sin Bandera,Kerosene,1347.4,1060,1460,15
 2026-11-29,FACAZ,Gasolina 93,1599.08,1557,1641,13
