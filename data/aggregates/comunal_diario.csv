@@ -88329,9 +88329,9 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-02,Atacama,Chañaral,Gasolina 97,1717,1717,1717,4
 2026-12-02,Atacama,Chañaral,Diésel,1558.25,1558,1559,4
 2026-12-02,Atacama,Chañaral,Gasolina 95,1687,1687,1687,4
-2026-12-02,Atacama,Diego de Almagro,Gasolina 93,1646.33,1646,1647,3
+2026-12-02,Atacama,Diego de Almagro,Gasolina 93,1646,1645,1647,3
 2026-12-02,Atacama,Diego de Almagro,Gasolina 97,1726.5,1725,1728,2
-2026-12-02,Atacama,Diego de Almagro,Diésel,1552.33,1552,1553,3
+2026-12-02,Atacama,Diego de Almagro,Diésel,1552,1551,1553,3
 2026-12-02,Atacama,Diego de Almagro,Kerosene,1497,1497,1497,2
 2026-12-02,Atacama,Diego de Almagro,Gasolina 95,1681,1681,1681,3
 2026-12-02,Atacama,Vallenar,Gasolina 93,1671.67,1658,1702,9
@@ -88371,10 +88371,10 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-02,Coquimbo,Illapel,Diésel,1499,1499,1499,3
 2026-12-02,Coquimbo,Illapel,Kerosene,1428,1428,1428,1
 2026-12-02,Coquimbo,Illapel,Gasolina 95,1631,1631,1631,3
-2026-12-02,Coquimbo,Los Vilos,Gasolina 93,1591.71,1582,1594,7
-2026-12-02,Coquimbo,Los Vilos,Gasolina 97,1676.43,1665,1679,7
+2026-12-02,Coquimbo,Los Vilos,Gasolina 93,1586.86,1560,1594,7
+2026-12-02,Coquimbo,Los Vilos,Gasolina 97,1671.57,1645,1679,7
 2026-12-02,Coquimbo,Los Vilos,Diésel,1509.71,1492,1596,7
-2026-12-02,Coquimbo,Los Vilos,Gasolina 95,1633.57,1623,1636,7
+2026-12-02,Coquimbo,Los Vilos,Gasolina 95,1628.71,1602,1636,7
 2026-12-02,Coquimbo,Los Vilos,Kerosene,1340,1340,1340,1
 2026-12-02,Coquimbo,Salamanca,Diésel,1499,1499,1499,3
 2026-12-02,Coquimbo,Salamanca,Gasolina 93,1595,1595,1595,2
@@ -88487,7 +88487,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-02,Valparaíso,Petorca,Gasolina 93,1581,1581,1581,1
 2026-12-02,Valparaíso,Petorca,Gasolina 97,1670,1670,1670,1
 2026-12-02,Valparaíso,Petorca,Diésel,1489,1489,1489,1
-2026-12-02,Valparaíso,Petorca,Kerosene,1355,1355,1355,1
+2026-12-02,Valparaíso,Petorca,Kerosene,1408,1408,1408,1
 2026-12-02,Valparaíso,Petorca,Gasolina 95,1626,1626,1626,1
 2026-12-02,Valparaíso,Zapallar,Gasolina 93,1588,1588,1588,1
 2026-12-02,Valparaíso,Zapallar,Gasolina 97,1674,1674,1674,1
@@ -88608,11 +88608,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Graneros,Diésel,1499.5,1492,1507,2
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Graneros,Kerosene,1374,1322,1426,2
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Graneros,Gasolina 95,1631,1626,1636,2
-2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Las Cabras,Gasolina 93,1620,1609,1646,5
+2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Las Cabras,Gasolina 93,1621.2,1609,1646,5
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Las Cabras,Gasolina 97,1683.67,1672,1707,3
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Las Cabras,Diésel,1553.5,1518,1659,4
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Las Cabras,Kerosene,1435.67,1405,1451,3
-2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Las Cabras,Gasolina 95,1652,1642,1678,4
+2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Las Cabras,Gasolina 95,1652.75,1642,1678,4
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Machalí,Gasolina 93,1613,1613,1613,2
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Machalí,Gasolina 97,1671,1671,1671,2
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Machalí,Diésel,1526,1524,1530,3
@@ -88635,7 +88635,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Pichidegua,Gasolina 97,1668,1668,1668,1
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Pichidegua,Diésel,1517.33,1514,1519,3
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Pichidegua,Kerosene,1460,1460,1460,1
-2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Pichidegua,Gasolina 95,1643.33,1638,1646,3
+2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Pichidegua,Gasolina 95,1645.33,1638,1649,3
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Quinta de Tilcoco,Gasolina 93,1606,1606,1606,3
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Quinta de Tilcoco,Gasolina 97,1669,1669,1669,2
 2026-12-02,Del Libertador Gral. Bernardo O’Higgins,Quinta de Tilcoco,Diésel,1516,1516,1516,2
@@ -88805,7 +88805,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-02,Del Maule,Parral,Kerosene,1363,1270,1396,6
 2026-12-02,Del Maule,Retiro,Gasolina 93,1579.67,1569,1585,3
 2026-12-02,Del Maule,Retiro,Gasolina 97,1648.33,1641,1653,3
-2026-12-02,Del Maule,Retiro,Diésel,1483.67,1481,1487,3
+2026-12-02,Del Maule,Retiro,Diésel,1484.33,1481,1487,3
 2026-12-02,Del Maule,Retiro,Gasolina 95,1612.67,1600,1619,3
 2026-12-02,Del Maule,San Javier,Gasolina 93,1587.75,1582,1602,8
 2026-12-02,Del Maule,San Javier,Gasolina 97,1654.5,1649,1673,6
@@ -88865,7 +88865,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-02,Del Maule,Pelarco,Kerosene,1376,1376,1376,1
 2026-12-02,Del Biobío,Los Ángeles,GLP,756.5,708,805,2
 2026-12-02,Del Biobío,Coronel,GLP,818,818,818,1
-2026-12-02,Del Biobío,Concepción,Kerosene,1383.33,1058,1427,24
+2026-12-02,Del Biobío,Concepción,Kerosene,1385.58,1058,1429,24
 2026-12-02,Del Biobío,Concepción,Gasolina 93,1574.54,1553,1591,37
 2026-12-02,Del Biobío,Concepción,Gasolina 95,1610.73,1591,1633,37
 2026-12-02,Del Biobío,Concepción,Gasolina 97,1647.57,1633,1672,35
@@ -89402,7 +89402,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-02,Metropolitana de Santiago,Las Condes,Gasolina 93,1585.85,1572,1594,26
 2026-12-02,Metropolitana de Santiago,Las Condes,Gasolina 97,1681.46,1648,1693,26
 2026-12-02,Metropolitana de Santiago,Las Condes,Diésel,1498.77,1485,1507,26
-2026-12-02,Metropolitana de Santiago,Las Condes,Kerosene,1398.75,1349,1443,16
+2026-12-02,Metropolitana de Santiago,Las Condes,Kerosene,1402.13,1349,1443,16
 2026-12-02,Metropolitana de Santiago,Las Condes,Gasolina 95,1633.23,1611,1643,26
 2026-12-02,Metropolitana de Santiago,Lo Barnechea,Gasolina 93,1586,1524,1603,17
 2026-12-02,Metropolitana de Santiago,Lo Barnechea,Gasolina 97,1689.12,1678,1702,17
