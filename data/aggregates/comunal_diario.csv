@@ -91257,8 +91257,8 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,Tarapacá,Pozo Almonte,Diésel,1549,1547,1550,3
 2026-12-04,Tarapacá,Pozo Almonte,Gasolina 95,1658,1658,1658,2
 2026-12-04,Antofagasta,Antofagasta,GLP,854,854,854,1
-2026-12-04,Antofagasta,Antofagasta,Gasolina 93,1637.91,1623,1670,32
-2026-12-04,Antofagasta,Antofagasta,Gasolina 97,1698.25,1684,1731,32
+2026-12-04,Antofagasta,Antofagasta,Gasolina 93,1637.88,1623,1670,32
+2026-12-04,Antofagasta,Antofagasta,Gasolina 97,1698.22,1684,1731,32
 2026-12-04,Antofagasta,Antofagasta,Diésel,1559.25,1542,1660,32
 2026-12-04,Antofagasta,Antofagasta,Kerosene,1661.67,1661,1662,3
 2026-12-04,Antofagasta,Antofagasta,Gasolina 95,1670.63,1656,1703,32
@@ -91423,10 +91423,10 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,Valparaíso,Villa Alemana,Diésel,1487,1487,1487,9
 2026-12-04,Valparaíso,Villa Alemana,Kerosene,1511.33,1498,1515,9
 2026-12-04,Valparaíso,Villa Alemana,Gasolina 95,1592,1592,1592,9
-2026-12-04,Valparaíso,Viña del Mar,Gasolina 93,1538.83,1525,1574,30
-2026-12-04,Valparaíso,Viña del Mar,Gasolina 95,1583.63,1569,1618,30
-2026-12-04,Valparaíso,Viña del Mar,Gasolina 97,1629.67,1614,1663,30
-2026-12-04,Valparaíso,Viña del Mar,Diésel,1471.07,1452,1490,30
+2026-12-04,Valparaíso,Viña del Mar,Gasolina 93,1538.63,1525,1574,30
+2026-12-04,Valparaíso,Viña del Mar,Gasolina 95,1583.43,1569,1618,30
+2026-12-04,Valparaíso,Viña del Mar,Gasolina 97,1629.47,1614,1663,30
+2026-12-04,Valparaíso,Viña del Mar,Diésel,1470.83,1452,1490,30
 2026-12-04,Valparaíso,Viña del Mar,Kerosene,1500.95,1383,1516,19
 2026-12-04,Valparaíso,Quillota,Gasolina 93,1541.2,1531,1547,15
 2026-12-04,Valparaíso,Quillota,Gasolina 97,1627.2,1617,1633,15
@@ -91458,11 +91458,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,Valparaíso,Cabildo,Diésel,1489,1489,1489,2
 2026-12-04,Valparaíso,Cabildo,Kerosene,1525,1525,1525,1
 2026-12-04,Valparaíso,Cabildo,Gasolina 95,1591,1591,1591,2
-2026-12-04,Valparaíso,Papudo,Gasolina 93,1550.5,1533,1568,2
-2026-12-04,Valparaíso,Papudo,Gasolina 97,1632,1615,1649,2
+2026-12-04,Valparaíso,Papudo,Gasolina 93,1533,1533,1533,2
+2026-12-04,Valparaíso,Papudo,Gasolina 97,1615,1615,1615,2
 2026-12-04,Valparaíso,Papudo,Diésel,1489.5,1489,1490,2
 2026-12-04,Valparaíso,Papudo,Kerosene,1514,1514,1514,1
-2026-12-04,Valparaíso,Papudo,Gasolina 95,1600,1583,1617,2
+2026-12-04,Valparaíso,Papudo,Gasolina 95,1583,1583,1583,2
 2026-12-04,Valparaíso,Petorca,Gasolina 93,1547,1547,1547,1
 2026-12-04,Valparaíso,Petorca,Gasolina 97,1636,1636,1636,1
 2026-12-04,Valparaíso,Petorca,Diésel,1489,1489,1489,1
@@ -91781,10 +91781,10 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,Del Maule,Parral,Diésel,1483.18,1475,1490,11
 2026-12-04,Del Maule,Parral,Gasolina 95,1584.27,1565,1630,11
 2026-12-04,Del Maule,Parral,Kerosene,1422.33,1270,1485,6
-2026-12-04,Del Maule,Retiro,Gasolina 93,1557.67,1552,1569,3
-2026-12-04,Del Maule,Retiro,Gasolina 97,1626.33,1618,1641,3
-2026-12-04,Del Maule,Retiro,Diésel,1484.33,1481,1487,3
-2026-12-04,Del Maule,Retiro,Gasolina 95,1590.67,1586,1600,3
+2026-12-04,Del Maule,Retiro,Gasolina 93,1547.67,1539,1552,3
+2026-12-04,Del Maule,Retiro,Gasolina 97,1616,1610,1620,3
+2026-12-04,Del Maule,Retiro,Diésel,1485,1483,1487,3
+2026-12-04,Del Maule,Retiro,Gasolina 95,1580.33,1569,1586,3
 2026-12-04,Del Maule,San Javier,Gasolina 93,1553.75,1546,1569,8
 2026-12-04,Del Maule,San Javier,Gasolina 97,1621.5,1616,1640,6
 2026-12-04,Del Maule,San Javier,Diésel,1470.22,1450,1479,9
@@ -91824,7 +91824,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,Del Maule,Pelluhue,Diésel,1464.33,1464,1465,3
 2026-12-04,Del Maule,Pelluhue,Kerosene,1530,1530,1530,3
 2026-12-04,Del Maule,Pelluhue,Gasolina 95,1556.33,1556,1557,3
-2026-12-04,Del Maule,Retiro,Kerosene,1412.5,1345,1480,2
+2026-12-04,Del Maule,Retiro,Kerosene,1485,1480,1490,2
 2026-12-04,Del Maule,Romeral,Gasolina 93,1575.67,1565,1582,3
 2026-12-04,Del Maule,Romeral,Gasolina 97,1637.33,1630,1645,3
 2026-12-04,Del Maule,Romeral,Diésel,1518.67,1508,1525,3
@@ -91863,11 +91863,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,Del Biobío,Penco,Gasolina 97,1618.17,1614,1623,6
 2026-12-04,Del Biobío,Penco,Diésel,1478.83,1475,1482,6
 2026-12-04,Del Biobío,Penco,Gasolina 95,1585.17,1581,1589,6
-2026-12-04,Del Biobío,Coronel,Gasolina 93,1560.22,1545,1580,9
-2026-12-04,Del Biobío,Coronel,Gasolina 97,1634.56,1619,1655,9
-2026-12-04,Del Biobío,Coronel,Diésel,1479.44,1479,1483,9
-2026-12-04,Del Biobío,Coronel,Kerosene,1447,1370,1502,7
-2026-12-04,Del Biobío,Coronel,Gasolina 95,1601.44,1586,1622,9
+2026-12-04,Del Biobío,Coronel,Gasolina 93,1556.67,1545,1580,9
+2026-12-04,Del Biobío,Coronel,Gasolina 97,1630.67,1619,1654,9
+2026-12-04,Del Biobío,Coronel,Diésel,1479.33,1479,1482,9
+2026-12-04,Del Biobío,Coronel,Kerosene,1465.86,1413,1502,7
+2026-12-04,Del Biobío,Coronel,Gasolina 95,1597.78,1586,1621,9
 2026-12-04,Del Biobío,Florida,Gasolina 93,1553,1553,1553,1
 2026-12-04,Del Biobío,Florida,Gasolina 97,1618,1618,1618,1
 2026-12-04,Del Biobío,Florida,Diésel,1482,1482,1482,1
@@ -91990,11 +91990,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,De la Araucanía,Carahue,Gasolina 97,1635.75,1630,1653,4
 2026-12-04,De la Araucanía,Carahue,Diésel,1498.25,1493,1514,4
 2026-12-04,De la Araucanía,Carahue,Gasolina 95,1601,1596,1616,4
-2026-12-04,De la Araucanía,Cunco,Gasolina 93,1589.5,1577,1610,4
-2026-12-04,De la Araucanía,Cunco,Gasolina 97,1656,1644,1677,4
+2026-12-04,De la Araucanía,Cunco,Gasolina 93,1581.25,1577,1594,4
+2026-12-04,De la Araucanía,Cunco,Gasolina 97,1647.75,1644,1659,4
 2026-12-04,De la Araucanía,Cunco,Diésel,1513.75,1512,1519,4
-2026-12-04,De la Araucanía,Cunco,Kerosene,1450,1450,1450,1
-2026-12-04,De la Araucanía,Cunco,Gasolina 95,1626,1613,1646,4
+2026-12-04,De la Araucanía,Cunco,Kerosene,1539,1539,1539,1
+2026-12-04,De la Araucanía,Cunco,Gasolina 95,1617.75,1613,1632,4
 2026-12-04,De la Araucanía,Freire,Gasolina 93,1575.5,1574,1577,2
 2026-12-04,De la Araucanía,Freire,Gasolina 97,1633,1625,1641,2
 2026-12-04,De la Araucanía,Freire,Diésel,1508.5,1508,1509,2
@@ -92013,11 +92013,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,De la Araucanía,Lautaro,Diésel,1494,1488,1498,5
 2026-12-04,De la Araucanía,Lautaro,Kerosene,1537,1537,1537,2
 2026-12-04,De la Araucanía,Lautaro,Gasolina 95,1604.6,1600,1607,5
-2026-12-04,De la Araucanía,Loncoche,Gasolina 93,1600.5,1582,1615,4
-2026-12-04,De la Araucanía,Loncoche,Gasolina 97,1669.5,1667,1673,4
-2026-12-04,De la Araucanía,Loncoche,Diésel,1523,1502,1542,4
+2026-12-04,De la Araucanía,Loncoche,Gasolina 93,1600.75,1582,1615,4
+2026-12-04,De la Araucanía,Loncoche,Gasolina 97,1669.75,1668,1673,4
+2026-12-04,De la Araucanía,Loncoche,Diésel,1523.25,1502,1542,4
 2026-12-04,De la Araucanía,Loncoche,Kerosene,1561,1561,1561,1
-2026-12-04,De la Araucanía,Loncoche,Gasolina 95,1631.5,1621,1642,4
+2026-12-04,De la Araucanía,Loncoche,Gasolina 95,1631.75,1621,1642,4
 2026-12-04,De la Araucanía,Nueva Imperial,Gasolina 93,1575.33,1574,1578,3
 2026-12-04,De la Araucanía,Nueva Imperial,Gasolina 97,1649,1648,1651,3
 2026-12-04,De la Araucanía,Nueva Imperial,Diésel,1504.67,1504,1506,3
@@ -92288,10 +92288,10 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,Magallanes y de la Antártica Chilena,Porvenir,Gasolina 97,1885,1885,1885,1
 2026-12-04,Magallanes y de la Antártica Chilena,Porvenir,Diésel,1747,1747,1747,1
 2026-12-04,Magallanes y de la Antártica Chilena,Porvenir,Gasolina 95,1842,1842,1842,1
-2026-12-04,Magallanes y de la Antártica Chilena,Punta Arenas,Gasolina 93,1608.56,1592,1637,16
-2026-12-04,Magallanes y de la Antártica Chilena,Punta Arenas,Gasolina 97,1689.69,1674,1717,16
+2026-12-04,Magallanes y de la Antártica Chilena,Punta Arenas,Gasolina 93,1608.63,1592,1637,16
+2026-12-04,Magallanes y de la Antártica Chilena,Punta Arenas,Gasolina 97,1689.75,1674,1717,16
 2026-12-04,Magallanes y de la Antártica Chilena,Punta Arenas,Diésel,1617.88,1596,1715,16
-2026-12-04,Magallanes y de la Antártica Chilena,Punta Arenas,Gasolina 95,1648.38,1632,1677,16
+2026-12-04,Magallanes y de la Antártica Chilena,Punta Arenas,Gasolina 95,1648.44,1632,1677,16
 2026-12-04,Magallanes y de la Antártica Chilena,Primavera,Gasolina 93,1806.33,1789,1841,3
 2026-12-04,Magallanes y de la Antártica Chilena,Primavera,Diésel,1726.33,1711,1757,3
 2026-12-04,Magallanes y de la Antártica Chilena,Natales,Gasolina 93,1641,1641,1641,4
@@ -92441,11 +92441,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,Metropolitana de Santiago,Renca,Gasolina 97,1603.6,1591,1621,5
 2026-12-04,Metropolitana de Santiago,Renca,Diésel,1444.43,1440,1449,7
 2026-12-04,Metropolitana de Santiago,Renca,Gasolina 95,1552,1540,1578,7
-2026-12-04,Metropolitana de Santiago,San Joaquín,Gasolina 93,1488,1468,1506,10
-2026-12-04,Metropolitana de Santiago,San Joaquín,Gasolina 97,1598.4,1574,1618,10
-2026-12-04,Metropolitana de Santiago,San Joaquín,Diésel,1451.6,1438,1464,10
+2026-12-04,Metropolitana de Santiago,San Joaquín,Gasolina 93,1487.9,1468,1506,10
+2026-12-04,Metropolitana de Santiago,San Joaquín,Gasolina 97,1598.3,1574,1618,10
+2026-12-04,Metropolitana de Santiago,San Joaquín,Diésel,1451.2,1438,1464,10
 2026-12-04,Metropolitana de Santiago,San Joaquín,Kerosene,1501.22,1388,1533,9
-2026-12-04,Metropolitana de Santiago,San Joaquín,Gasolina 95,1544.4,1520,1563,10
+2026-12-04,Metropolitana de Santiago,San Joaquín,Gasolina 95,1544.3,1520,1563,10
 2026-12-04,Metropolitana de Santiago,San Miguel,Gasolina 93,1499,1495,1506,6
 2026-12-04,Metropolitana de Santiago,San Miguel,Gasolina 97,1609.17,1599,1618,6
 2026-12-04,Metropolitana de Santiago,San Miguel,Diésel,1458.5,1446,1475,6
@@ -92461,11 +92461,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,Metropolitana de Santiago,Vitacura,Diésel,1492.95,1466,1507,22
 2026-12-04,Metropolitana de Santiago,Vitacura,Kerosene,1524.17,1515,1533,12
 2026-12-04,Metropolitana de Santiago,Vitacura,Gasolina 95,1594.95,1557,1610,22
-2026-12-04,Metropolitana de Santiago,Puente Alto,Gasolina 93,1488,1458,1532,29
-2026-12-04,Metropolitana de Santiago,Puente Alto,Gasolina 97,1611.67,1575,1645,27
+2026-12-04,Metropolitana de Santiago,Puente Alto,Gasolina 93,1487.93,1458,1532,29
+2026-12-04,Metropolitana de Santiago,Puente Alto,Gasolina 97,1611.59,1575,1645,27
 2026-12-04,Metropolitana de Santiago,Puente Alto,Diésel,1413.93,1368,1525,30
 2026-12-04,Metropolitana de Santiago,Puente Alto,Kerosene,1522.73,1439,1537,22
-2026-12-04,Metropolitana de Santiago,Puente Alto,Gasolina 95,1521.7,1327,1591,30
+2026-12-04,Metropolitana de Santiago,Puente Alto,Gasolina 95,1521.63,1327,1591,30
 2026-12-04,Metropolitana de Santiago,Pirque,Gasolina 93,1532,1532,1532,2
 2026-12-04,Metropolitana de Santiago,Pirque,Gasolina 97,1645,1645,1645,2
 2026-12-04,Metropolitana de Santiago,Pirque,Diésel,1473,1472,1474,2
@@ -92535,11 +92535,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,Metropolitana de Santiago,El Monte,Diésel,1445.25,1434,1449,4
 2026-12-04,Metropolitana de Santiago,El Monte,Kerosene,1525,1525,1525,3
 2026-12-04,Metropolitana de Santiago,El Monte,Gasolina 95,1557.25,1546,1561,4
-2026-12-04,Metropolitana de Santiago,Isla de Maipo,Gasolina 93,1549.5,1539,1554,4
-2026-12-04,Metropolitana de Santiago,Isla de Maipo,Gasolina 97,1656,1647,1662,3
+2026-12-04,Metropolitana de Santiago,Isla de Maipo,Gasolina 93,1549,1538,1554,4
+2026-12-04,Metropolitana de Santiago,Isla de Maipo,Gasolina 97,1655.33,1646,1661,3
 2026-12-04,Metropolitana de Santiago,Isla de Maipo,Diésel,1495.75,1485,1500,4
 2026-12-04,Metropolitana de Santiago,Isla de Maipo,Kerosene,1531.67,1525,1535,3
-2026-12-04,Metropolitana de Santiago,Isla de Maipo,Gasolina 95,1597.5,1587,1602,4
+2026-12-04,Metropolitana de Santiago,Isla de Maipo,Gasolina 95,1597,1586,1602,4
 2026-12-04,Metropolitana de Santiago,Padre Hurtado,Gasolina 93,1495.4,1493,1496,5
 2026-12-04,Metropolitana de Santiago,Padre Hurtado,Gasolina 97,1582,1582,1582,4
 2026-12-04,Metropolitana de Santiago,Padre Hurtado,Diésel,1473,1449,1479,5
@@ -92584,7 +92584,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-04,De los Ríos,Valdivia,Gasolina 95,1634.26,1616,1665,19
 2026-12-04,De los Ríos,Lanco,Gasolina 93,1597.67,1577,1608,3
 2026-12-04,De los Ríos,Lanco,Gasolina 97,1668,1664,1672,2
-2026-12-04,De los Ríos,Lanco,Diésel,1492.67,1490,1497,3
+2026-12-04,De los Ríos,Lanco,Diésel,1493,1490,1497,3
 2026-12-04,De los Ríos,Lanco,Kerosene,1561,1555,1567,2
 2026-12-04,De los Ríos,Lanco,Gasolina 95,1626.67,1607,1638,3
 2026-12-04,De los Ríos,Los Lagos,Gasolina 93,1602,1594,1626,4
