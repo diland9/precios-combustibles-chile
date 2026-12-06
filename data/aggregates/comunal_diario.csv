@@ -92877,8 +92877,8 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-05,Valparaíso,Limache,Kerosene,1475.4,1381,1513,5
 2026-12-05,Valparaíso,Limache,Gasolina 95,1598.58,1578,1663,12
 2026-12-05,Valparaíso,Limache,Gasolina 97,1642.42,1618,1702,12
-2026-12-05,Valparaíso,Valparaíso,Gasolina 93,1505.14,1479,1551,35
-2026-12-05,Valparaíso,Valparaíso,Gasolina 97,1609.68,1574,1640,31
+2026-12-05,Valparaíso,Valparaíso,Gasolina 93,1505.09,1479,1551,35
+2026-12-05,Valparaíso,Valparaíso,Gasolina 97,1609.61,1574,1640,31
 2026-12-05,Valparaíso,Valparaíso,Diésel,1468.74,1448,1489,35
 2026-12-05,Valparaíso,Valparaíso,Gasolina 95,1555.44,1531,1598,34
 2026-12-05,Valparaíso,Valparaíso,Kerosene,1483.93,1317,1514,14
@@ -93530,16 +93530,16 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-05,De la Araucanía,Vilcún,Gasolina 97,1635,1630,1640,2
 2026-12-05,De la Araucanía,Vilcún,Diésel,1506.5,1501,1512,2
 2026-12-05,De la Araucanía,Vilcún,Gasolina 95,1604.5,1600,1609,2
-2026-12-05,De la Araucanía,Villarrica,Gasolina 93,1584.47,1564,1611,15
-2026-12-05,De la Araucanía,Villarrica,Gasolina 97,1634.6,1611,1661,15
+2026-12-05,De la Araucanía,Villarrica,Gasolina 93,1580.47,1564,1611,15
+2026-12-05,De la Araucanía,Villarrica,Gasolina 97,1630.33,1611,1660,15
 2026-12-05,De la Araucanía,Villarrica,Diésel,1510.33,1496,1515,15
-2026-12-05,De la Araucanía,Villarrica,Gasolina 95,1609.87,1588,1636,15
-2026-12-05,De la Araucanía,Villarrica,Kerosene,1518.09,1449,1544,11
-2026-12-05,De la Araucanía,Angol,Gasolina 93,1543.75,1532,1547,8
-2026-12-05,De la Araucanía,Angol,Gasolina 97,1628.57,1616,1631,7
-2026-12-05,De la Araucanía,Angol,Diésel,1469.13,1457,1472,8
+2026-12-05,De la Araucanía,Villarrica,Gasolina 95,1605.87,1588,1636,15
+2026-12-05,De la Araucanía,Villarrica,Kerosene,1526.18,1449,1544,11
+2026-12-05,De la Araucanía,Angol,Gasolina 93,1543.5,1532,1547,8
+2026-12-05,De la Araucanía,Angol,Gasolina 97,1628.43,1616,1631,7
+2026-12-05,De la Araucanía,Angol,Diésel,1469,1457,1472,8
 2026-12-05,De la Araucanía,Angol,Kerosene,1474.8,1310,1516,5
-2026-12-05,De la Araucanía,Angol,Gasolina 95,1578.38,1567,1582,8
+2026-12-05,De la Araucanía,Angol,Gasolina 95,1578,1567,1582,8
 2026-12-05,De la Araucanía,Collipulli,Gasolina 93,1568.25,1545,1578,4
 2026-12-05,De la Araucanía,Collipulli,Gasolina 97,1630,1629,1632,4
 2026-12-05,De la Araucanía,Collipulli,Diésel,1486.75,1471,1492,4
