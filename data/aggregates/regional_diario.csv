@@ -6383,3 +6383,98 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-10,Ñuble,Diésel,1477.83,1449,1615,77
 2026-12-10,Ñuble,Kerosene,1466.1,1060,1539,42
 2026-12-10,Ñuble,Gasolina 95,1578.97,1550,1650,77
+2026-12-11,Tarapacá,Gasolina 93,1618.77,1598,1684,30
+2026-12-11,Tarapacá,Gasolina 97,1672.57,1654,1743,30
+2026-12-11,Tarapacá,Diésel,1505.76,1479,1633,34
+2026-12-11,Tarapacá,Gasolina 95,1643.33,1623,1710,30
+2026-12-11,Tarapacá,Kerosene,1579.5,1543,1616,2
+2026-12-11,Antofagasta,GLP,852,852,852,1
+2026-12-11,Antofagasta,Gasolina 93,1639.31,1623,1670,54
+2026-12-11,Antofagasta,Gasolina 97,1697.74,1684,1731,54
+2026-12-11,Antofagasta,Diésel,1562.31,1542,1660,54
+2026-12-11,Antofagasta,Kerosene,1618,1544,1709,9
+2026-12-11,Antofagasta,Gasolina 95,1670.09,1656,1703,54
+2026-12-11,Atacama,GLP,861,861,861,1
+2026-12-11,Atacama,Gasolina 93,1626.95,1605,1702,42
+2026-12-11,Atacama,Gasolina 97,1692.63,1671,1768,40
+2026-12-11,Atacama,Diésel,1561,1538,1703,42
+2026-12-11,Atacama,Gasolina 95,1660.05,1637,1734,42
+2026-12-11,Atacama,Kerosene,1503,1409,1586,7
+2026-12-11,Coquimbo,GLP,852,852,852,3
+2026-12-11,Coquimbo,Gasolina 93,1606.49,1555,1679,94
+2026-12-11,Coquimbo,Gasolina 97,1676.75,1637,1751,87
+2026-12-11,Coquimbo,Diésel,1541.19,1492,1686,95
+2026-12-11,Coquimbo,Gasolina 95,1642.17,1597,1715,90
+2026-12-11,Coquimbo,Kerosene,1480,1396,1542,27
+2026-12-11,Valparaíso,GLP,788,655,886,4
+2026-12-11,Valparaíso,Gasolina 93,1542.3,1476,1959,215
+2026-12-11,Valparaíso,Diésel,1485.4,1448,1794,215
+2026-12-11,Valparaíso,Kerosene,1452.04,1079,1528,121
+2026-12-11,Valparaíso,Gasolina 95,1584.78,1523,1663,211
+2026-12-11,Valparaíso,Gasolina 97,1628.89,1565,1702,198
+2026-12-11,Del Libertador Gral. Bernardo O’Higgins,GLP,680.25,620,734,4
+2026-12-11,Del Libertador Gral. Bernardo O’Higgins,Gasolina 93,1568.61,1461,1646,131
+2026-12-11,Del Libertador Gral. Bernardo O’Higgins,Gasolina 97,1636.19,1517,1707,104
+2026-12-11,Del Libertador Gral. Bernardo O’Higgins,Diésel,1511.01,1231,1659,131
+2026-12-11,Del Libertador Gral. Bernardo O’Higgins,Kerosene,1473.87,1103,1612,75
+2026-12-11,Del Libertador Gral. Bernardo O’Higgins,Gasolina 95,1601.95,1492,1692,130
+2026-12-11,Del Maule,GLP,701.83,625,782,6
+2026-12-11,Del Maule,Gasolina 93,1549.98,1476,1622,166
+2026-12-11,Del Maule,Gasolina 97,1622.14,1589,1660,111
+2026-12-11,Del Maule,Diésel,1478.96,1445,1537,169
+2026-12-11,Del Maule,Gasolina 95,1582.24,1511,1642,165
+2026-12-11,Del Maule,Kerosene,1437.8,1074,1584,95
+2026-12-11,Del Biobío,GLP,759,690,824,4
+2026-12-11,Del Biobío,Kerosene,1435.89,1058,1516,95
+2026-12-11,Del Biobío,Gasolina 93,1541.2,1209,1602,179
+2026-12-11,Del Biobío,Gasolina 95,1578.74,1533,1631,176
+2026-12-11,Del Biobío,Gasolina 97,1613.59,1568,1665,162
+2026-12-11,Del Biobío,Diésel,1477.86,1451,1591,181
+2026-12-11,De la Araucanía,GLP,706.5,685,728,2
+2026-12-11,De la Araucanía,Gasolina 93,1570.57,1521,1705,145
+2026-12-11,De la Araucanía,Gasolina 97,1635.69,1605,1767,134
+2026-12-11,De la Araucanía,Diésel,1499.74,1456,1604,145
+2026-12-11,De la Araucanía,Gasolina 95,1602.83,1547,1737,145
+2026-12-11,De la Araucanía,Kerosene,1472.57,1310,1561,74
+2026-12-11,De los Lagos,GLP,802,802,802,1
+2026-12-11,De los Lagos,Gasolina 93,1605.59,1570,1795,128
+2026-12-11,De los Lagos,Gasolina 97,1662.04,1626,1858,125
+2026-12-11,De los Lagos,Diésel,1544.84,1515,1763,130
+2026-12-11,De los Lagos,Kerosene,1512.36,1339,1780,75
+2026-12-11,De los Lagos,Gasolina 95,1637.85,1596,1821,130
+2026-12-11,Aysén del Gral. Carlos Ibáñez del Campo,Gasolina 93,1629.68,935,1782,22
+2026-12-11,Aysén del Gral. Carlos Ibáñez del Campo,Gasolina 97,1722.47,1686,1820,19
+2026-12-11,Aysén del Gral. Carlos Ibáñez del Campo,Diésel,1655.91,1580,1802,23
+2026-12-11,Aysén del Gral. Carlos Ibáñez del Campo,Kerosene,1591.25,1545,1669,16
+2026-12-11,Aysén del Gral. Carlos Ibáñez del Campo,Gasolina 95,1697.71,1651,1833,21
+2026-12-11,Magallanes y de la Antártica Chilena,GNC,419.2,408,458,5
+2026-12-11,Magallanes y de la Antártica Chilena,Gasolina 93,1649.79,1592,1841,28
+2026-12-11,Magallanes y de la Antártica Chilena,Diésel,1644.82,1596,1759,28
+2026-12-11,Magallanes y de la Antártica Chilena,Gasolina 97,1704.41,1674,1881,22
+2026-12-11,Magallanes y de la Antártica Chilena,Gasolina 95,1663.64,1632,1838,22
+2026-12-11,Magallanes y de la Antártica Chilena,GLP,601,601,601,1
+2026-12-11,Metropolitana de Santiago,GLP,725.27,590,802,15
+2026-12-11,Metropolitana de Santiago,GNC,952.5,899,1091,4
+2026-12-11,Metropolitana de Santiago,Gasolina 93,1509.76,1402,1594,597
+2026-12-11,Metropolitana de Santiago,Gasolina 97,1606.17,1487,1693,563
+2026-12-11,Metropolitana de Santiago,Diésel,1460.25,1249,1604,606
+2026-12-11,Metropolitana de Santiago,Kerosene,1451.31,1000,1592,394
+2026-12-11,Metropolitana de Santiago,Gasolina 95,1554.75,1434,1643,600
+2026-12-11,De los Ríos,GLP,861,861,861,1
+2026-12-11,De los Ríos,Gasolina 93,1602.58,1577,1899,53
+2026-12-11,De los Ríos,Gasolina 97,1660.53,1640,1692,47
+2026-12-11,De los Ríos,Diésel,1529.3,1490,1797,56
+2026-12-11,De los Ríos,Kerosene,1501.79,1400,1587,28
+2026-12-11,De los Ríos,Gasolina 95,1634.52,1607,1933,54
+2026-12-11,Arica y Parinacota,GLP,681.5,625,738,2
+2026-12-11,Arica y Parinacota,Gasolina 93,1622.47,1606,1630,15
+2026-12-11,Arica y Parinacota,Gasolina 97,1676.47,1662,1685,15
+2026-12-11,Arica y Parinacota,Diésel,1539.86,1495,1555,22
+2026-12-11,Arica y Parinacota,Gasolina 95,1649.35,1628,1658,17
+2026-12-11,Arica y Parinacota,Kerosene,1622,1622,1622,1
+2026-12-11,Ñuble,GLP,806,806,806,1
+2026-12-11,Ñuble,Gasolina 93,1542.79,1513,1620,77
+2026-12-11,Ñuble,Gasolina 97,1610.78,1585,1659,58
+2026-12-11,Ñuble,Diésel,1477.81,1449,1615,77
+2026-12-11,Ñuble,Kerosene,1435.45,1060,1523,42
+2026-12-11,Ñuble,Gasolina 95,1578.55,1550,1650,77
