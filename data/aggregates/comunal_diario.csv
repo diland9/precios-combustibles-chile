@@ -100785,7 +100785,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-11,Del Biobío,Chiguayante,Gasolina 95,1577,1565,1580,5
 2026-12-11,Del Biobío,Chiguayante,Gasolina 97,1618,1606,1621,5
 2026-12-11,Del Biobío,Chiguayante,Diésel,1479.2,1468,1482,5
-2026-12-11,Del Biobío,Chiguayante,Kerosene,1463.5,1448,1510,4
+2026-12-11,Del Biobío,Chiguayante,Kerosene,1448,1448,1448,4
 2026-12-11,Del Biobío,San Pedro de la Paz,Gasolina 93,1544,1537,1547,10
 2026-12-11,Del Biobío,San Pedro de la Paz,Gasolina 97,1615.6,1608,1621,10
 2026-12-11,Del Biobío,San Pedro de la Paz,Diésel,1478.6,1473,1483,10
@@ -101368,7 +101368,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-11,Metropolitana de Santiago,Recoleta,Gasolina 93,1475.17,1454,1498,12
 2026-12-11,Metropolitana de Santiago,Recoleta,Gasolina 97,1564.7,1545,1583,10
 2026-12-11,Metropolitana de Santiago,Recoleta,Diésel,1452.33,1438,1455,12
-2026-12-11,Metropolitana de Santiago,Recoleta,Kerosene,1408.11,1077,1528,9
+2026-12-11,Metropolitana de Santiago,Recoleta,Kerosene,1400.89,1077,1528,9
 2026-12-11,Metropolitana de Santiago,Recoleta,Gasolina 95,1525.17,1505,1541,12
 2026-12-11,Metropolitana de Santiago,Renca,Gasolina 93,1509.71,1499,1542,7
 2026-12-11,Metropolitana de Santiago,Renca,Gasolina 97,1603.6,1591,1621,5

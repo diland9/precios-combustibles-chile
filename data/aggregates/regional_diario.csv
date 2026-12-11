@@ -6425,7 +6425,7 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-11,Del Maule,Gasolina 95,1582.24,1511,1642,165
 2026-12-11,Del Maule,Kerosene,1437.8,1074,1584,95
 2026-12-11,Del Biobío,GLP,759,690,824,4
-2026-12-11,Del Biobío,Kerosene,1435.89,1058,1516,95
+2026-12-11,Del Biobío,Kerosene,1435.24,1058,1516,95
 2026-12-11,Del Biobío,Gasolina 93,1541.2,1209,1602,179
 2026-12-11,Del Biobío,Gasolina 95,1578.74,1533,1631,176
 2026-12-11,Del Biobío,Gasolina 97,1613.59,1568,1665,162
@@ -6458,7 +6458,7 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-11,Metropolitana de Santiago,Gasolina 93,1509.76,1402,1594,597
 2026-12-11,Metropolitana de Santiago,Gasolina 97,1606.17,1487,1693,563
 2026-12-11,Metropolitana de Santiago,Diésel,1460.25,1249,1604,606
-2026-12-11,Metropolitana de Santiago,Kerosene,1451.31,1000,1592,394
+2026-12-11,Metropolitana de Santiago,Kerosene,1451.15,1000,1592,394
 2026-12-11,Metropolitana de Santiago,Gasolina 95,1554.75,1434,1643,600
 2026-12-11,De los Ríos,GLP,861,861,861,1
 2026-12-11,De los Ríos,Gasolina 93,1602.58,1577,1899,53
