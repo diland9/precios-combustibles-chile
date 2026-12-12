@@ -5060,14 +5060,14 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-12,1456,ARAMCO,De los Lagos,Osorno,Panamericana Sur km. 915 0,-40.5533364039344,-73.09353827978076,97,Gasolina 97,1665.000,$/L,AutoServicio,2026-12-03 08:11:04
 2026-12-12,1456,ARAMCO,De los Lagos,Osorno,Panamericana Sur km. 915 0,-40.5533364039344,-73.09353827978076,DI,Petroleo Diesel,1535.000,$/L,AutoServicio,2026-12-03 19:21:22
 2026-12-12,1456,ARAMCO,De los Lagos,Osorno,Panamericana Sur km. 915 0,-40.5533364039344,-73.09353827978076,95,Gasolina 95,1634.000,$/L,AutoServicio,2026-12-03 19:21:22
-2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,93,Gasolina 93,1603.000,$/L,AutoServicio,2026-12-03 08:34:43
-2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,97,Gasolina 97,1664.000,$/L,AutoServicio,2026-12-03 08:34:43
+2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,93,Gasolina 93,1604.000,$/L,AutoServicio,2026-12-12 07:49:48
+2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,97,Gasolina 97,1665.000,$/L,AutoServicio,2026-12-12 07:49:48
 2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,DI,Petroleo Diesel,1535.000,$/L,AutoServicio,2026-12-04 10:18:56
 2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,KE,Kerosene,1501.000,$/L,AutoServicio,2026-12-10 08:30:13
-2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,95,Gasolina 95,1634.000,$/L,AutoServicio,2026-12-03 08:34:43
-2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,A93,Gasolina 93,1588.000,$/L,Asistido,2026-12-03 08:34:43
-2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,A95,Gasolina 95,1619.000,$/L,Asistido,2026-12-03 08:34:43
-2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,A97,Gasolina 97,1649.000,$/L,Asistido,2026-12-03 08:34:43
+2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,95,Gasolina 95,1635.000,$/L,AutoServicio,2026-12-12 07:49:48
+2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,A93,Gasolina 93,1589.000,$/L,Asistido,2026-12-12 07:49:48
+2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,A95,Gasolina 95,1620.000,$/L,Asistido,2026-12-12 07:49:48
+2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,A97,Gasolina 97,1650.000,$/L,Asistido,2026-12-12 07:49:48
 2026-12-12,1457,ARAMCO,De los Lagos,Osorno,Avenida Manuel Rodriguez 1562,-40.57758780940854,-73.12338292876666,ADI,Petroleo Diesel,1520.000,$/L,Asistido,2026-12-04 10:18:56
 2026-12-12,1458,ARAMCO,De los Lagos,Osorno,Variante Chorrillos S/N 1 sta teresita 0,-40.56926,-73.16680,93,Gasolina 93,1604.000,$/L,AutoServicio,2026-12-03 17:32:03
 2026-12-12,1458,ARAMCO,De los Lagos,Osorno,Variante Chorrillos S/N 1 sta teresita 0,-40.56926,-73.16680,97,Gasolina 97,1665.000,$/L,AutoServicio,2026-12-03 17:32:03
@@ -6887,7 +6887,7 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-12,1686,ARAMCO,Metropolitana de Santiago,La Granja,Santa Rosa 10302,-33.554816084570845,-70.63132882118225,A95,Gasolina 95,1527.000,$/L,Asistido,2026-12-03 08:32:23
 2026-12-12,1686,ARAMCO,Metropolitana de Santiago,La Granja,Santa Rosa 10302,-33.554816084570845,-70.63132882118225,A97,Gasolina 97,1568.000,$/L,Asistido,2026-12-03 08:32:23
 2026-12-12,1686,ARAMCO,Metropolitana de Santiago,La Granja,Santa Rosa 10302,-33.554816084570845,-70.63132882118225,ADI,Petroleo Diesel,1450.000,$/L,Asistido,2026-11-19 08:31:37
-2026-12-12,1692,ARAMCO,Metropolitana de Santiago,La Pintana,Santa Rosa 10801,-33.56049116518439,-70.63108860688476,KE,Kerosene,1471.000,$/L,AutoServicio,2026-12-10 14:55:17
+2026-12-12,1692,ARAMCO,Metropolitana de Santiago,La Pintana,Santa Rosa 10801,-33.56049116518439,-70.63108860688476,KE,Kerosene,1470.000,$/L,AutoServicio,2026-12-12 07:44:19
 2026-12-12,1692,ARAMCO,Metropolitana de Santiago,La Pintana,Santa Rosa 10801,-33.56049116518439,-70.63108860688476,A93,Gasolina 93,1477.000,$/L,Asistido,2026-12-03 08:09:11
 2026-12-12,1692,ARAMCO,Metropolitana de Santiago,La Pintana,Santa Rosa 10801,-33.56049116518439,-70.63108860688476,A95,Gasolina 95,1531.000,$/L,Asistido,2026-12-03 08:09:11
 2026-12-12,1692,ARAMCO,Metropolitana de Santiago,La Pintana,Santa Rosa 10801,-33.56049116518439,-70.63108860688476,A97,Gasolina 97,1572.000,$/L,Asistido,2026-12-03 08:09:11

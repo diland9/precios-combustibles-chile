@@ -102611,11 +102611,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-12,De los Lagos,Quellón,Diésel,1547.8,1537,1552,5
 2026-12-12,De los Lagos,Quellón,Kerosene,1571,1546,1608,3
 2026-12-12,De los Lagos,Quellón,Gasolina 95,1626.4,1615,1630,5
-2026-12-12,De los Lagos,Osorno,Gasolina 93,1599.73,1588,1605,26
-2026-12-12,De los Lagos,Osorno,Gasolina 97,1660.69,1649,1665,26
+2026-12-12,De los Lagos,Osorno,Gasolina 93,1599.81,1589,1605,26
+2026-12-12,De los Lagos,Osorno,Gasolina 97,1660.77,1650,1665,26
 2026-12-12,De los Lagos,Osorno,Diésel,1531.19,1520,1536,26
 2026-12-12,De los Lagos,Osorno,Kerosene,1502.33,1497,1560,15
-2026-12-12,De los Lagos,Osorno,Gasolina 95,1630.65,1619,1635,26
+2026-12-12,De los Lagos,Osorno,Gasolina 95,1630.73,1620,1635,26
 2026-12-12,De los Lagos,Purranque,Gasolina 93,1615.67,1605,1637,3
 2026-12-12,De los Lagos,Purranque,Gasolina 97,1674.67,1664,1696,3
 2026-12-12,De los Lagos,Purranque,Diésel,1533.67,1533,1534,3
@@ -102790,7 +102790,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-12,Metropolitana de Santiago,La Pintana,Gasolina 93,1498.83,1469,1540,6
 2026-12-12,Metropolitana de Santiago,La Pintana,Gasolina 97,1589.6,1572,1619,5
 2026-12-12,Metropolitana de Santiago,La Pintana,Diésel,1436.83,1424,1454,6
-2026-12-12,Metropolitana de Santiago,La Pintana,Kerosene,1386.5,1069,1533,6
+2026-12-12,Metropolitana de Santiago,La Pintana,Kerosene,1386.33,1069,1533,6
 2026-12-12,Metropolitana de Santiago,La Pintana,Gasolina 95,1549,1519,1588,6
 2026-12-12,Metropolitana de Santiago,La Reina,Gasolina 93,1527.5,1500,1549,10
 2026-12-12,Metropolitana de Santiago,La Reina,Gasolina 97,1618.7,1605,1637,10
