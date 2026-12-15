@@ -1120,7 +1120,7 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,325,COPEC,Valparaíso,Viña del Mar,QUILLOTA 724,-33.015874355685604,-71.5446424484253,93,Gasolina 93,1540.000,$/L,AutoServicio,2026-12-02 21:36:32
 2026-12-15,325,COPEC,Valparaíso,Viña del Mar,QUILLOTA 724,-33.015874355685604,-71.5446424484253,97,Gasolina 97,1629.000,$/L,AutoServicio,2026-12-02 21:36:32
 2026-12-15,325,COPEC,Valparaíso,Viña del Mar,QUILLOTA 724,-33.015874355685604,-71.5446424484253,DI,Petroleo Diesel,1475.000,$/L,AutoServicio,2026-11-18 21:20:53
-2026-12-15,325,COPEC,Valparaíso,Viña del Mar,QUILLOTA 724,-33.015874355685604,-71.5446424484253,KE,Kerosene,1516.000,$/L,AutoServicio,2026-12-02 21:36:32
+2026-12-15,325,COPEC,Valparaíso,Viña del Mar,QUILLOTA 724,-33.015874355685604,-71.5446424484253,KE,Kerosene,1452.000,$/L,AutoServicio,2026-12-15 11:28:07
 2026-12-15,325,COPEC,Valparaíso,Viña del Mar,QUILLOTA 724,-33.015874355685604,-71.5446424484253,95,Gasolina 95,1584.000,$/L,AutoServicio,2026-12-02 21:36:32
 2026-12-15,326,COPEC,Valparaíso,Viña del Mar,AGUA SANTA 820,-33.032480034743244,-71.5654993057251,93,Gasolina 93,1532.000,$/L,AutoServicio,2026-12-03 11:45:50
 2026-12-15,326,COPEC,Valparaíso,Viña del Mar,AGUA SANTA 820,-33.032480034743244,-71.5654993057251,97,Gasolina 97,1628.000,$/L,AutoServicio,2026-12-03 11:45:50
@@ -1388,7 +1388,7 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,456,COPEC,Valparaíso,Llaillay,Av. Jose Manuel Balmaceda 1490,-32.837442,-70.966998,93,Gasolina 93,1539.000,$/L,AutoServicio,2026-12-03 08:59:48
 2026-12-15,456,COPEC,Valparaíso,Llaillay,Av. Jose Manuel Balmaceda 1490,-32.837442,-70.966998,97,Gasolina 97,1615.000,$/L,AutoServicio,2026-12-03 08:59:48
 2026-12-15,456,COPEC,Valparaíso,Llaillay,Av. Jose Manuel Balmaceda 1490,-32.837442,-70.966998,DI,Petroleo Diesel,1477.000,$/L,AutoServicio,2026-11-19 08:58:37
-2026-12-15,456,COPEC,Valparaíso,Llaillay,Av. Jose Manuel Balmaceda 1490,-32.837442,-70.966998,KE,Kerosene,1453.000,$/L,AutoServicio,2026-12-10 15:09:21
+2026-12-15,456,COPEC,Valparaíso,Llaillay,Av. Jose Manuel Balmaceda 1490,-32.837442,-70.966998,KE,Kerosene,1449.000,$/L,AutoServicio,2026-12-15 11:44:16
 2026-12-15,456,COPEC,Valparaíso,Llaillay,Av. Jose Manuel Balmaceda 1490,-32.837442,-70.966998,95,Gasolina 95,1577.000,$/L,AutoServicio,2026-12-03 08:59:48
 2026-12-15,462,COPEC,Valparaíso,Santa María,"irarrazabal, esquina o´higgins, s/n, 0",-32.7477892699211,-70.65755814313889,93,Gasolina 93,1554.000,$/L,AutoServicio,2026-12-03 16:40:44
 2026-12-15,462,COPEC,Valparaíso,Santa María,"irarrazabal, esquina o´higgins, s/n, 0",-32.7477892699211,-70.65755814313889,97,Gasolina 97,1637.000,$/L,AutoServicio,2026-12-03 16:40:44
@@ -1993,7 +1993,7 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,523,COPEC,Del Libertador Gral. Bernardo O’Higgins,Rancagua,Alameda Bernardo O'Higgins 1915,-34.159876,-70.760273,97,Gasolina 97,1637.000,$/L,AutoServicio,2026-12-03 09:47:59
 2026-12-15,523,COPEC,Del Libertador Gral. Bernardo O’Higgins,Rancagua,Alameda Bernardo O'Higgins 1915,-34.159876,-70.760273,DI,Petroleo Diesel,1522.000,$/L,AutoServicio,2026-12-03 09:47:59
 2026-12-15,523,COPEC,Del Libertador Gral. Bernardo O’Higgins,Rancagua,Alameda Bernardo O'Higgins 1915,-34.159876,-70.760273,KE,Kerosene,1489.000,$/L,AutoServicio,2026-12-11 08:46:54
-2026-12-15,523,COPEC,Del Libertador Gral. Bernardo O’Higgins,Rancagua,Alameda Bernardo O'Higgins 1915,-34.159876,-70.760273,95,Gasolina 95,1609.000,$/L,AutoServicio,2026-12-03 09:47:59
+2026-12-15,523,COPEC,Del Libertador Gral. Bernardo O’Higgins,Rancagua,Alameda Bernardo O'Higgins 1915,-34.159876,-70.760273,95,Gasolina 95,1607.000,$/L,AutoServicio,2026-12-15 08:36:09
 2026-12-15,547,ARAMCO,Del Libertador Gral. Bernardo O’Higgins,Coltauco,"CAMINO PEUMO S/N, MONS. LECAROS 0",-34.28707716854766,-71.08430027961731,93,Gasolina 93,1577.000,$/L,AutoServicio,2026-12-03 09:23:44
 2026-12-15,547,ARAMCO,Del Libertador Gral. Bernardo O’Higgins,Coltauco,"CAMINO PEUMO S/N, MONS. LECAROS 0",-34.28707716854766,-71.08430027961731,97,Gasolina 97,1643.000,$/L,AutoServicio,2026-12-03 09:23:44
 2026-12-15,547,ARAMCO,Del Libertador Gral. Bernardo O’Higgins,Coltauco,"CAMINO PEUMO S/N, MONS. LECAROS 0",-34.28707716854766,-71.08430027961731,DI,Petroleo Diesel,1520.000,$/L,AutoServicio,2026-11-27 13:05:27
@@ -3209,7 +3209,7 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,2238,COPEC,Del Maule,Talca,Avenida San Miguel 5647,-35.449134661151646,-71.59792508497964,93,Gasolina 93,1545.000,$/L,AutoServicio,2026-12-03 09:32:02
 2026-12-15,2238,COPEC,Del Maule,Talca,Avenida San Miguel 5647,-35.449134661151646,-71.59792508497964,95,Gasolina 95,1571.000,$/L,AutoServicio,2026-12-03 09:32:02
 2026-12-15,2238,COPEC,Del Maule,Talca,Avenida San Miguel 5647,-35.449134661151646,-71.59792508497964,97,Gasolina 97,1604.000,$/L,AutoServicio,2026-12-14 09:12:02
-2026-12-15,2238,COPEC,Del Maule,Talca,Avenida San Miguel 5647,-35.449134661151646,-71.59792508497964,KE,Kerosene,1471.000,$/L,AutoServicio,2026-12-03 09:36:47
+2026-12-15,2238,COPEC,Del Maule,Talca,Avenida San Miguel 5647,-35.449134661151646,-71.59792508497964,KE,Kerosene,1462.000,$/L,AutoServicio,2026-12-15 10:22:27
 2026-12-15,2238,COPEC,Del Maule,Talca,Avenida San Miguel 5647,-35.449134661151646,-71.59792508497964,DI,Petroleo Diesel,1464.000,$/L,AutoServicio,2026-11-19 10:48:22
 2026-12-15,2244,COPEC,Del Maule,Teno,Ruta 5 sur km 164.33 Monterilla,-34.81553815864515,-71.06083969780664,93,Gasolina 93,1580.000,$/L,AutoServicio,2026-12-11 12:24:45
 2026-12-15,2244,COPEC,Del Maule,Teno,Ruta 5 sur km 164.33 Monterilla,-34.81553815864515,-71.06083969780664,95,Gasolina 95,1614.000,$/L,AutoServicio,2026-12-11 12:24:45
@@ -3476,7 +3476,7 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,992,COPEC,Del Biobío,Los Ángeles,AV. GABRIELA MISTRAL 1625,-37.47364687002044,-72.32923150062561,93,Gasolina 93,1527.000,$/L,AutoServicio,2026-12-03 09:55:41
 2026-12-15,992,COPEC,Del Biobío,Los Ángeles,AV. GABRIELA MISTRAL 1625,-37.47364687002044,-72.32923150062561,97,Gasolina 97,1582.000,$/L,AutoServicio,2026-12-03 09:55:41
 2026-12-15,992,COPEC,Del Biobío,Los Ángeles,AV. GABRIELA MISTRAL 1625,-37.47364687002044,-72.32923150062561,DI,Petroleo Diesel,1474.000,$/L,AutoServicio,2026-11-19 09:57:37
-2026-12-15,992,COPEC,Del Biobío,Los Ángeles,AV. GABRIELA MISTRAL 1625,-37.47364687002044,-72.32923150062561,KE,Kerosene,1508.000,$/L,AutoServicio,2026-12-03 09:55:41
+2026-12-15,992,COPEC,Del Biobío,Los Ángeles,AV. GABRIELA MISTRAL 1625,-37.47364687002044,-72.32923150062561,KE,Kerosene,1446.000,$/L,AutoServicio,2026-12-15 11:13:59
 2026-12-15,992,COPEC,Del Biobío,Los Ángeles,AV. GABRIELA MISTRAL 1625,-37.47364687002044,-72.32923150062561,95,Gasolina 95,1560.000,$/L,AutoServicio,2026-12-03 09:55:41
 2026-12-15,993,COPEC,Del Biobío,Los Ángeles,RUTA PANAMERICANA SUR KM. 506 0,-37.441975895500526,-72.32743978500366,93,Gasolina 93,1527.000,$/L,AutoServicio,2026-12-03 09:15:15
 2026-12-15,993,COPEC,Del Biobío,Los Ángeles,RUTA PANAMERICANA SUR KM. 506 0,-37.441975895500526,-72.32743978500366,97,Gasolina 97,1588.000,$/L,AutoServicio,2026-12-03 09:15:15
@@ -4238,10 +4238,10 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,1283,COPEC,De la Araucanía,Victoria,AVDA. ARTURO PRAT 1090,-38.23236532170313,-72.34052896499634,DI,Petroleo Diesel,1462.000,$/L,AutoServicio,2026-11-19 00:39:08
 2026-12-15,1283,COPEC,De la Araucanía,Victoria,AVDA. ARTURO PRAT 1090,-38.23236532170313,-72.34052896499634,KE,Kerosene,1460.000,$/L,AutoServicio,2026-12-10 00:28:22
 2026-12-15,1283,COPEC,De la Araucanía,Victoria,AVDA. ARTURO PRAT 1090,-38.23236532170313,-72.34052896499634,95,Gasolina 95,1558.000,$/L,AutoServicio,2026-12-03 01:01:10
-2026-12-15,1284,COPEC,De la Araucanía,Victoria,"RUTA 5 SUR KM.614,3 0",-38.28085829491896,-72.366943359375,93,Gasolina 93,1568.000,$/L,AutoServicio,2026-12-10 13:43:09
-2026-12-15,1284,COPEC,De la Araucanía,Victoria,"RUTA 5 SUR KM.614,3 0",-38.28085829491896,-72.366943359375,97,Gasolina 97,1631.000,$/L,AutoServicio,2026-12-10 13:43:09
-2026-12-15,1284,COPEC,De la Araucanía,Victoria,"RUTA 5 SUR KM.614,3 0",-38.28085829491896,-72.366943359375,DI,Petroleo Diesel,1488.000,$/L,AutoServicio,2026-12-10 13:43:09
-2026-12-15,1284,COPEC,De la Araucanía,Victoria,"RUTA 5 SUR KM.614,3 0",-38.28085829491896,-72.366943359375,95,Gasolina 95,1601.000,$/L,AutoServicio,2026-12-10 13:43:09
+2026-12-15,1284,COPEC,De la Araucanía,Victoria,"RUTA 5 SUR KM.614,3 0",-38.28085829491896,-72.366943359375,93,Gasolina 93,1567.000,$/L,AutoServicio,2026-12-15 07:46:27
+2026-12-15,1284,COPEC,De la Araucanía,Victoria,"RUTA 5 SUR KM.614,3 0",-38.28085829491896,-72.366943359375,97,Gasolina 97,1630.000,$/L,AutoServicio,2026-12-15 07:46:41
+2026-12-15,1284,COPEC,De la Araucanía,Victoria,"RUTA 5 SUR KM.614,3 0",-38.28085829491896,-72.366943359375,DI,Petroleo Diesel,1487.000,$/L,AutoServicio,2026-12-15 07:46:41
+2026-12-15,1284,COPEC,De la Araucanía,Victoria,"RUTA 5 SUR KM.614,3 0",-38.28085829491896,-72.366943359375,95,Gasolina 95,1600.000,$/L,AutoServicio,2026-12-15 07:46:27
 2026-12-15,1149,HN,De la Araucanía,Temuco,AVENIDA PEDRO DE VALDIVIA 2610,-38.715217402133206,-72.6307761669159,93,Gasolina 93,1560.000,$/L,AutoServicio,2026-12-03 16:25:01
 2026-12-15,1149,HN,De la Araucanía,Temuco,AVENIDA PEDRO DE VALDIVIA 2610,-38.715217402133206,-72.6307761669159,DI,Petroleo Diesel,1497.000,$/L,AutoServicio,2026-12-03 16:25:01
 2026-12-15,1149,HN,De la Araucanía,Temuco,AVENIDA PEDRO DE VALDIVIA 2610,-38.715217402133206,-72.6307761669159,KE,Kerosene,1310.000,$/L,AutoServicio,2026-10-01 16:14:57
@@ -5924,7 +5924,7 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,1765,COPEC,Metropolitana de Santiago,Maipú,El Rosal 6443,-33.47945123517077,-70.75601398944855,93,Gasolina 93,1483.000,$/L,AutoServicio,2026-12-03 07:45:26
 2026-12-15,1765,COPEC,Metropolitana de Santiago,Maipú,El Rosal 6443,-33.47945123517077,-70.75601398944855,97,Gasolina 97,1556.000,$/L,AutoServicio,2026-12-03 07:45:26
 2026-12-15,1765,COPEC,Metropolitana de Santiago,Maipú,El Rosal 6443,-33.47945123517077,-70.75601398944855,DI,Petroleo Diesel,1458.000,$/L,AutoServicio,2026-11-20 16:39:21
-2026-12-15,1765,COPEC,Metropolitana de Santiago,Maipú,El Rosal 6443,-33.47945123517077,-70.75601398944855,KE,Kerosene,1533.000,$/L,AutoServicio,2026-12-03 07:45:26
+2026-12-15,1765,COPEC,Metropolitana de Santiago,Maipú,El Rosal 6443,-33.47945123517077,-70.75601398944855,KE,Kerosene,1478.000,$/L,AutoServicio,2026-12-15 12:10:34
 2026-12-15,1765,COPEC,Metropolitana de Santiago,Maipú,El Rosal 6443,-33.47945123517077,-70.75601398944855,95,Gasolina 95,1516.000,$/L,AutoServicio,2026-12-03 07:45:26
 2026-12-15,1765,COPEC,Metropolitana de Santiago,Maipú,El Rosal 6443,-33.47945123517077,-70.75601398944855,A93,Gasolina 93,1468.000,$/L,Asistido,2026-12-03 07:45:26
 2026-12-15,1765,COPEC,Metropolitana de Santiago,Maipú,El Rosal 6443,-33.47945123517077,-70.75601398944855,A95,Gasolina 95,1501.000,$/L,Asistido,2026-12-03 07:45:26
@@ -6125,7 +6125,7 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,1864,COPEC,Metropolitana de Santiago,Pudahuel,José Joaquín Pérez 8408,-33.43016990035761,-70.74119746685028,KE,Kerosene,1425.000,$/L,AutoServicio,2026-12-10 20:39:49
 2026-12-15,1864,COPEC,Metropolitana de Santiago,Pudahuel,José Joaquín Pérez 8408,-33.43016990035761,-70.74119746685028,A93,Gasolina 93,1481.000,$/L,Asistido,2026-12-03 00:04:11
 2026-12-15,1864,COPEC,Metropolitana de Santiago,Pudahuel,José Joaquín Pérez 8408,-33.43016990035761,-70.74119746685028,A95,Gasolina 95,1518.000,$/L,Asistido,2026-12-03 00:04:11
-2026-12-15,1864,COPEC,Metropolitana de Santiago,Pudahuel,José Joaquín Pérez 8408,-33.43016990035761,-70.74119746685028,A97,Gasolina 97,1558.000,$/L,Asistido,2026-12-14 16:51:41
+2026-12-15,1864,COPEC,Metropolitana de Santiago,Pudahuel,José Joaquín Pérez 8408,-33.43016990035761,-70.74119746685028,A97,Gasolina 97,1560.000,$/L,Asistido,2026-12-15 11:00:50
 2026-12-15,1864,COPEC,Metropolitana de Santiago,Pudahuel,José Joaquín Pérez 8408,-33.43016990035761,-70.74119746685028,ADI,Petroleo Diesel,1457.000,$/L,Asistido,2026-11-19 00:03:35
 2026-12-15,1865,COPEC,Metropolitana de Santiago,Pudahuel,"Costanera Norte Km. 33, 75",-33.43434228704284,-70.81057548522949,93,Gasolina 93,1562.000,$/L,AutoServicio,2026-12-03 21:06:54
 2026-12-15,1865,COPEC,Metropolitana de Santiago,Pudahuel,"Costanera Norte Km. 33, 75",-33.43434228704284,-70.81057548522949,97,Gasolina 97,1658.000,$/L,AutoServicio,2026-12-03 21:06:54
@@ -6681,11 +6681,11 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,1917,Ruta 5 Norte,Metropolitana de Santiago,Recoleta,Recoleta 3380,-33.39511549706048,-70.64300084288328,DI,Petroleo Diesel,1455.000,$/L,AutoServicio,2026-11-19 14:45:32
 2026-12-15,1917,Ruta 5 Norte,Metropolitana de Santiago,Recoleta,Recoleta 3380,-33.39511549706048,-70.64300084288328,KE,Kerosene,1330.000,$/L,AutoServicio,2026-10-29 14:20:34
 2026-12-15,1917,Ruta 5 Norte,Metropolitana de Santiago,Recoleta,Recoleta 3380,-33.39511549706048,-70.64300084288328,95,Gasolina 95,1538.000,$/L,AutoServicio,2026-12-03 14:47:35
-2026-12-15,1925,COPEC,Metropolitana de Santiago,Renca,jose manuel balmaceda 4574,-33.4023010945511,-70.71487426757812,93,Gasolina 93,1505.000,$/L,AutoServicio,2026-12-03 07:22:46
+2026-12-15,1925,COPEC,Metropolitana de Santiago,Renca,jose manuel balmaceda 4574,-33.4023010945511,-70.71487426757812,93,Gasolina 93,1503.000,$/L,AutoServicio,2026-12-15 12:06:39
 2026-12-15,1925,COPEC,Metropolitana de Santiago,Renca,jose manuel balmaceda 4574,-33.4023010945511,-70.71487426757812,97,Gasolina 97,1602.000,$/L,AutoServicio,2026-12-03 07:22:46
-2026-12-15,1925,COPEC,Metropolitana de Santiago,Renca,jose manuel balmaceda 4574,-33.4023010945511,-70.71487426757812,DI,Petroleo Diesel,1440.000,$/L,AutoServicio,2026-11-19 07:14:29
+2026-12-15,1925,COPEC,Metropolitana de Santiago,Renca,jose manuel balmaceda 4574,-33.4023010945511,-70.71487426757812,DI,Petroleo Diesel,1444.000,$/L,AutoServicio,2026-12-15 12:06:39
 2026-12-15,1925,COPEC,Metropolitana de Santiago,Renca,jose manuel balmaceda 4574,-33.4023010945511,-70.71487426757812,KE,Kerosene,1458.000,$/L,AutoServicio,2026-12-10 07:19:28
-2026-12-15,1925,COPEC,Metropolitana de Santiago,Renca,jose manuel balmaceda 4574,-33.4023010945511,-70.71487426757812,95,Gasolina 95,1540.000,$/L,AutoServicio,2026-12-03 07:22:46
+2026-12-15,1925,COPEC,Metropolitana de Santiago,Renca,jose manuel balmaceda 4574,-33.4023010945511,-70.71487426757812,95,Gasolina 95,1542.000,$/L,AutoServicio,2026-12-15 12:06:39
 2026-12-15,1927,Sin Bandera,Metropolitana de Santiago,Renca,BRASIL 6980,-33.40096653471211,-70.74302673339844,93,Gasolina 93,1499.000,$/L,AutoServicio,2026-12-10 13:27:44
 2026-12-15,1927,Sin Bandera,Metropolitana de Santiago,Renca,BRASIL 6980,-33.40096653471211,-70.74302673339844,DI,Petroleo Diesel,1440.000,$/L,AutoServicio,2026-11-19 14:30:19
 2026-12-15,1927,Sin Bandera,Metropolitana de Santiago,Renca,BRASIL 6980,-33.40096653471211,-70.74302673339844,KE,Kerosene,1070.000,$/L,AutoServicio,2026-07-09 14:54:54
@@ -7049,7 +7049,7 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,1881,ARAMCO,Metropolitana de Santiago,Quilicura,O'Higgins 99,-33.36532889641687,-70.73044717311859,93,Gasolina 93,1513.000,$/L,AutoServicio,2026-12-03 10:08:00
 2026-12-15,1881,ARAMCO,Metropolitana de Santiago,Quilicura,O'Higgins 99,-33.36532889641687,-70.73044717311859,97,Gasolina 97,1589.000,$/L,AutoServicio,2026-12-03 10:08:00
 2026-12-15,1881,ARAMCO,Metropolitana de Santiago,Quilicura,O'Higgins 99,-33.36532889641687,-70.73044717311859,DI,Petroleo Diesel,1446.000,$/L,AutoServicio,2026-11-19 08:19:55
-2026-12-15,1881,ARAMCO,Metropolitana de Santiago,Quilicura,O'Higgins 99,-33.36532889641687,-70.73044717311859,KE,Kerosene,1531.000,$/L,AutoServicio,2026-12-03 10:08:00
+2026-12-15,1881,ARAMCO,Metropolitana de Santiago,Quilicura,O'Higgins 99,-33.36532889641687,-70.73044717311859,KE,Kerosene,1468.000,$/L,AutoServicio,2026-12-15 10:55:21
 2026-12-15,1881,ARAMCO,Metropolitana de Santiago,Quilicura,O'Higgins 99,-33.36532889641687,-70.73044717311859,95,Gasolina 95,1560.000,$/L,AutoServicio,2026-12-03 10:08:00
 2026-12-15,1882,ARAMCO,Metropolitana de Santiago,Quilicura,San Martín 599,-33.370015121173175,-70.73838114738464,A95,Gasolina 95,1560.000,$/L,Asistido,2026-12-03 09:17:32
 2026-12-15,1882,ARAMCO,Metropolitana de Santiago,Quilicura,San Martín 599,-33.370015121173175,-70.73838114738464,A97,Gasolina 97,1589.000,$/L,Asistido,2026-12-03 09:17:32
@@ -7543,10 +7543,10 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,1807,SHELL,Metropolitana de Santiago,Ñuñoa,Avenida José Pedro Alessandri 1135,-33.46494410116654,-70.59882044792175,A95,Gasolina 95,1525.000,$/L,Asistido,2026-12-03 10:20:51
 2026-12-15,1807,SHELL,Metropolitana de Santiago,Ñuñoa,Avenida José Pedro Alessandri 1135,-33.46494410116654,-70.59882044792175,A97,Gasolina 97,1575.000,$/L,Asistido,2026-12-14 21:35:41
 2026-12-15,1807,SHELL,Metropolitana de Santiago,Ñuñoa,Avenida José Pedro Alessandri 1135,-33.46494410116654,-70.59882044792175,ADI,Petroleo Diesel,1444.000,$/L,Asistido,2026-12-14 21:35:41
-2026-12-15,1808,GO!,Metropolitana de Santiago,Ñuñoa,José Pedro Alessandri 1039,-33.46419675242842,-70.59865951538086,93,Gasolina 93,1499.000,$/L,AutoServicio,2026-12-02 17:39:39
-2026-12-15,1808,GO!,Metropolitana de Santiago,Ñuñoa,José Pedro Alessandri 1039,-33.46419675242842,-70.59865951538086,DI,Petroleo Diesel,1449.000,$/L,AutoServicio,2026-12-02 17:41:00
+2026-12-15,1808,GO!,Metropolitana de Santiago,Ñuñoa,José Pedro Alessandri 1039,-33.46419675242842,-70.59865951538086,93,Gasolina 93,1466.000,$/L,AutoServicio,2026-12-15 09:34:34
+2026-12-15,1808,GO!,Metropolitana de Santiago,Ñuñoa,José Pedro Alessandri 1039,-33.46419675242842,-70.59865951538086,DI,Petroleo Diesel,1444.000,$/L,AutoServicio,2026-12-15 09:34:34
 2026-12-15,1808,GO!,Metropolitana de Santiago,Ñuñoa,José Pedro Alessandri 1039,-33.46419675242842,-70.59865951538086,GLP,GLP Vehicular,668.000,$/m3,AutoServicio,2026-11-17 15:35:50
-2026-12-15,1808,GO!,Metropolitana de Santiago,Ñuñoa,José Pedro Alessandri 1039,-33.46419675242842,-70.59865951538086,95,Gasolina 95,1551.000,$/L,AutoServicio,2026-12-02 17:39:39
+2026-12-15,1808,GO!,Metropolitana de Santiago,Ñuñoa,José Pedro Alessandri 1039,-33.46419675242842,-70.59865951538086,95,Gasolina 95,1518.000,$/L,AutoServicio,2026-12-15 09:34:34
 2026-12-15,1817,SHELL,Metropolitana de Santiago,Pedro Aguirre Cerda,Avenida Departamental 2400,-33.49776514767982,-70.67232370376587,93,Gasolina 93,1496.000,$/L,AutoServicio,2026-12-03 10:20:48
 2026-12-15,1817,SHELL,Metropolitana de Santiago,Pedro Aguirre Cerda,Avenida Departamental 2400,-33.49776514767982,-70.67232370376587,97,Gasolina 97,1618.000,$/L,AutoServicio,2026-12-03 10:20:48
 2026-12-15,1817,SHELL,Metropolitana de Santiago,Pedro Aguirre Cerda,Avenida Departamental 2400,-33.49776514767982,-70.67232370376587,DI,Petroleo Diesel,1460.000,$/L,AutoServicio,2026-11-19 10:20:39
@@ -8194,8 +8194,8 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,2130,SHELL,Metropolitana de Santiago,El Monte,Avenida Los Libertadores 454,-33.681534745204175,-70.98240584135055,DI,Petroleo Diesel,1449.000,$/L,AutoServicio,2026-11-19 10:20:59
 2026-12-15,2130,SHELL,Metropolitana de Santiago,El Monte,Avenida Los Libertadores 454,-33.681534745204175,-70.98240584135055,KE,Kerosene,1463.000,$/L,AutoServicio,2026-12-10 10:21:07
 2026-12-15,2130,SHELL,Metropolitana de Santiago,El Monte,Avenida Los Libertadores 454,-33.681534745204175,-70.98240584135055,95,Gasolina 95,1561.000,$/L,AutoServicio,2026-12-04 11:35:50
-2026-12-15,2157,COPEC,Metropolitana de Santiago,Renca,Domingo Santa María 3329,-33.40908199348367,-70.69306161509716,93,Gasolina 93,1505.000,$/L,AutoServicio,2026-12-03 07:49:33
-2026-12-15,2157,COPEC,Metropolitana de Santiago,Renca,Domingo Santa María 3329,-33.40908199348367,-70.69306161509716,95,Gasolina 95,1540.000,$/L,AutoServicio,2026-12-03 07:49:33
+2026-12-15,2157,COPEC,Metropolitana de Santiago,Renca,Domingo Santa María 3329,-33.40908199348367,-70.69306161509716,93,Gasolina 93,1503.000,$/L,AutoServicio,2026-12-15 11:43:54
+2026-12-15,2157,COPEC,Metropolitana de Santiago,Renca,Domingo Santa María 3329,-33.40908199348367,-70.69306161509716,95,Gasolina 95,1542.000,$/L,AutoServicio,2026-12-15 11:43:54
 2026-12-15,2157,COPEC,Metropolitana de Santiago,Renca,Domingo Santa María 3329,-33.40908199348367,-70.69306161509716,97,Gasolina 97,1602.000,$/L,AutoServicio,2026-12-03 07:49:33
 2026-12-15,2157,COPEC,Metropolitana de Santiago,Renca,Domingo Santa María 3329,-33.40908199348367,-70.69306161509716,KE,Kerosene,1468.000,$/L,AutoServicio,2026-12-10 09:00:01
 2026-12-15,2157,COPEC,Metropolitana de Santiago,Renca,Domingo Santa María 3329,-33.40908199348367,-70.69306161509716,DI,Petroleo Diesel,1449.000,$/L,AutoServicio,2026-11-19 07:43:47
@@ -8895,7 +8895,7 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-15,1075,SHELL,Ñuble,Chillán,AVDA ALONSO DE ERCILLA 2411,-36.625262388899195,-72.08230197429657,95,Gasolina 95,1573.000,$/L,AutoServicio,2026-12-10 15:20:21
 2026-12-15,1076,ARAMCO,Ñuble,Chillán,AV.OHIGGINS Longitudinal sur n 7-33 esquina ecuador. 7,-36.598166919000974,-72.10566133260727,93,Gasolina 93,1536.000,$/L,AutoServicio,2026-12-03 10:00:42
 2026-12-15,1076,ARAMCO,Ñuble,Chillán,AV.OHIGGINS Longitudinal sur n 7-33 esquina ecuador. 7,-36.598166919000974,-72.10566133260727,97,Gasolina 97,1595.000,$/L,AutoServicio,2026-12-03 10:00:42
-2026-12-15,1076,ARAMCO,Ñuble,Chillán,AV.OHIGGINS Longitudinal sur n 7-33 esquina ecuador. 7,-36.598166919000974,-72.10566133260727,DI,Petroleo Diesel,1458.000,$/L,AutoServicio,2026-12-10 09:49:43
+2026-12-15,1076,ARAMCO,Ñuble,Chillán,AV.OHIGGINS Longitudinal sur n 7-33 esquina ecuador. 7,-36.598166919000974,-72.10566133260727,DI,Petroleo Diesel,1457.000,$/L,AutoServicio,2026-12-15 08:47:32
 2026-12-15,1076,ARAMCO,Ñuble,Chillán,AV.OHIGGINS Longitudinal sur n 7-33 esquina ecuador. 7,-36.598166919000974,-72.10566133260727,KE,Kerosene,1449.000,$/L,AutoServicio,2026-12-10 09:49:43
 2026-12-15,1076,ARAMCO,Ñuble,Chillán,AV.OHIGGINS Longitudinal sur n 7-33 esquina ecuador. 7,-36.598166919000974,-72.10566133260727,95,Gasolina 95,1573.000,$/L,AutoServicio,2026-12-03 10:00:42
 2026-12-15,1078,SHELL,Ñuble,Chillán,avenida vicente mendez 1344,-36.588910,-72.079086,93,Gasolina 93,1528.000,$/L,AutoServicio,2026-12-03 10:21:04
