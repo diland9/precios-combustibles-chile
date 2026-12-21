@@ -114054,16 +114054,16 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-20,Del Maule,San Rafael,Gasolina 97,1635,1625,1640,3
 2026-12-20,Del Maule,San Rafael,Diésel,1476.75,1465,1482,4
 2026-12-20,Del Maule,San Rafael,Gasolina 95,1595.75,1584,1601,4
-2026-12-20,Del Maule,Cauquenes,Gasolina 93,1526.63,1512,1532,8
+2026-12-20,Del Maule,Cauquenes,Gasolina 93,1526.5,1512,1532,8
 2026-12-20,Del Maule,Cauquenes,Gasolina 97,1620,1608,1623,5
 2026-12-20,Del Maule,Cauquenes,Diésel,1456.25,1444,1459,8
-2026-12-20,Del Maule,Cauquenes,Kerosene,1394.4,1074,1480,5
-2026-12-20,Del Maule,Cauquenes,Gasolina 95,1567.13,1553,1572,8
-2026-12-20,Del Maule,Curicó,Gasolina 93,1579.77,1574,1581,13
-2026-12-20,Del Maule,Curicó,Gasolina 97,1640,1633,1645,13
+2026-12-20,Del Maule,Cauquenes,Kerosene,1397.6,1074,1480,5
+2026-12-20,Del Maule,Cauquenes,Gasolina 95,1567,1553,1572,8
+2026-12-20,Del Maule,Curicó,Gasolina 93,1579.69,1574,1581,13
+2026-12-20,Del Maule,Curicó,Gasolina 97,1639.92,1633,1644,13
 2026-12-20,Del Maule,Curicó,Diésel,1523.14,1517,1525,14
 2026-12-20,Del Maule,Curicó,Kerosene,1454.8,1096,1497,10
-2026-12-20,Del Maule,Curicó,Gasolina 95,1608.38,1601,1614,13
+2026-12-20,Del Maule,Curicó,Gasolina 95,1608.31,1601,1613,13
 2026-12-20,Del Maule,Hualañé,Gasolina 93,1585,1585,1585,2
 2026-12-20,Del Maule,Hualañé,Gasolina 97,1649,1649,1649,2
 2026-12-20,Del Maule,Hualañé,Diésel,1531,1531,1531,2
@@ -114302,10 +114302,10 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-20,Del Biobío,Quilleco,Gasolina 95,1559,1559,1559,1
 2026-12-20,Del Biobío,Quilleco,Diésel,1474,1474,1474,1
 2026-12-20,De la Araucanía,Temuco,GLP,704.5,685,724,2
-2026-12-20,De la Araucanía,Temuco,Gasolina 93,1565.49,1549,1575,43
-2026-12-20,De la Araucanía,Temuco,Gasolina 97,1630.07,1613,1638,41
+2026-12-20,De la Araucanía,Temuco,Gasolina 93,1565.44,1549,1575,43
+2026-12-20,De la Araucanía,Temuco,Gasolina 97,1630.02,1613,1638,41
 2026-12-20,De la Araucanía,Temuco,Diésel,1499.05,1481,1508,42
-2026-12-20,De la Araucanía,Temuco,Gasolina 95,1599.4,1584,1609,43
+2026-12-20,De la Araucanía,Temuco,Gasolina 95,1599.35,1584,1609,43
 2026-12-20,De la Araucanía,Temuco,Kerosene,1485.81,1463,1491,26
 2026-12-20,De la Araucanía,Carahue,Gasolina 93,1559.25,1553,1577,4
 2026-12-20,De la Araucanía,Carahue,Gasolina 97,1635.25,1629,1652,4
@@ -114433,8 +114433,8 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-20,De la Araucanía,Toltén,Diésel,1512.5,1511,1514,2
 2026-12-20,De la Araucanía,Toltén,Kerosene,1418.5,1417,1420,2
 2026-12-20,De la Araucanía,Toltén,Gasolina 95,1620,1618,1622,2
-2026-12-20,De la Araucanía,Los Sauces,Gasolina 93,1535.5,1535,1536,2
-2026-12-20,De la Araucanía,Los Sauces,Diésel,1477.5,1477,1478,2
+2026-12-20,De la Araucanía,Los Sauces,Gasolina 93,1536,1536,1536,2
+2026-12-20,De la Araucanía,Los Sauces,Diésel,1478,1478,1478,2
 2026-12-20,De la Araucanía,Los Sauces,Gasolina 95,1563,1546,1580,2
 2026-12-20,De la Araucanía,Los Sauces,Gasolina 97,1640,1640,1640,1
 2026-12-20,De la Araucanía,Traiguén,Kerosene,1481,1481,1481,1

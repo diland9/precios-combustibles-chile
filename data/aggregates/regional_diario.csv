@@ -7274,11 +7274,11 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-20,Del Libertador Gral. Bernardo O’Higgins,Kerosene,1479.95,1103,1628,74
 2026-12-20,Del Libertador Gral. Bernardo O’Higgins,Gasolina 95,1598.84,1492,1678,130
 2026-12-20,Del Maule,GLP,701.83,625,782,6
-2026-12-20,Del Maule,Gasolina 93,1548.53,1480,1621,168
-2026-12-20,Del Maule,Gasolina 97,1620.93,1588,1659,113
+2026-12-20,Del Maule,Gasolina 93,1548.52,1480,1621,168
+2026-12-20,Del Maule,Gasolina 97,1620.92,1588,1659,113
 2026-12-20,Del Maule,Diésel,1478.47,1444,1537,171
-2026-12-20,Del Maule,Gasolina 95,1580.69,1515,1641,167
-2026-12-20,Del Maule,Kerosene,1454.08,1074,1584,96
+2026-12-20,Del Maule,Gasolina 95,1580.68,1515,1641,167
+2026-12-20,Del Maule,Kerosene,1454.25,1074,1584,96
 2026-12-20,Del Biobío,GLP,764,690,834,4
 2026-12-20,Del Biobío,Kerosene,1446.09,1058,1516,96
 2026-12-20,Del Biobío,Gasolina 93,1540.45,1209,1602,179
@@ -7286,10 +7286,10 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-20,Del Biobío,Gasolina 97,1612.86,1567,1665,162
 2026-12-20,Del Biobío,Diésel,1477.24,1451,1591,181
 2026-12-20,De la Araucanía,GLP,704.5,685,724,2
-2026-12-20,De la Araucanía,Gasolina 93,1569.36,1519,1672,145
-2026-12-20,De la Araucanía,Gasolina 97,1634.53,1604,1734,134
-2026-12-20,De la Araucanía,Diésel,1499.71,1456,1604,144
-2026-12-20,De la Araucanía,Gasolina 95,1601.34,1546,1704,145
+2026-12-20,De la Araucanía,Gasolina 93,1569.35,1519,1672,145
+2026-12-20,De la Araucanía,Gasolina 97,1634.51,1604,1734,134
+2026-12-20,De la Araucanía,Diésel,1499.72,1456,1604,144
+2026-12-20,De la Araucanía,Gasolina 95,1601.33,1546,1704,145
 2026-12-20,De la Araucanía,Kerosene,1481.59,1406,1571,75
 2026-12-20,De los Lagos,GLP,798,798,798,1
 2026-12-20,De los Lagos,Gasolina 93,1606.36,1569,1879,130
