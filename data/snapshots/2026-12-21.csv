@@ -5719,7 +5719,7 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-21,1662,COPEC,Metropolitana de Santiago,La Florida,Avenida La Florida 11215,-33.55690824266376,-70.56082963943481,97,Gasolina 97,1617.000,$/L,AutoServicio,2026-12-03 00:00:34
 2026-12-21,1662,COPEC,Metropolitana de Santiago,La Florida,Avenida La Florida 11215,-33.55690824266376,-70.56082963943481,DI,Petroleo Diesel,1401.000,$/L,AutoServicio,2026-11-19 00:13:42
 2026-12-21,1662,COPEC,Metropolitana de Santiago,La Florida,Avenida La Florida 11215,-33.55690824266376,-70.56082963943481,KE,Kerosene,1485.000,$/L,AutoServicio,2026-12-18 11:00:24
-2026-12-21,1662,COPEC,Metropolitana de Santiago,La Florida,Avenida La Florida 11215,-33.55690824266376,-70.56082963943481,95,Gasolina 95,1507.000,$/L,AutoServicio,2026-12-10 17:07:21
+2026-12-21,1662,COPEC,Metropolitana de Santiago,La Florida,Avenida La Florida 11215,-33.55690824266376,-70.56082963943481,95,Gasolina 95,1503.000,$/L,AutoServicio,2026-12-21 21:11:40
 2026-12-21,1663,COPEC,Metropolitana de Santiago,La Florida,Lía Aguirre 10,-33.52311011373261,-70.59966266155243,93,Gasolina 93,1483.000,$/L,AutoServicio,2026-12-03 07:51:27
 2026-12-21,1663,COPEC,Metropolitana de Santiago,La Florida,Lía Aguirre 10,-33.52311011373261,-70.59966266155243,97,Gasolina 97,1587.000,$/L,AutoServicio,2026-12-03 07:51:27
 2026-12-21,1663,COPEC,Metropolitana de Santiago,La Florida,Lía Aguirre 10,-33.52311011373261,-70.59966266155243,DI,Petroleo Diesel,1454.000,$/L,AutoServicio,2026-11-19 06:54:06
@@ -8382,7 +8382,7 @@ fecha,estacion_id,marca,region,comuna,direccion,latitud,longitud,combustible_cor
 2026-12-21,1315,Hola,De los Ríos,Lanco,Bernardo O'Higgins 790,-39.4559946432244,-72.76921002902225,95,Gasolina 95,1612.000,$/L,AutoServicio,2026-12-09 12:23:54
 2026-12-21,1316,COPEC,De los Ríos,Lanco,"Arturo Prat s/n KM 26, Ruta CH 203, Malalhue",-39.53856500907855,-72.5140569008056,93,Gasolina 93,1606.000,$/L,AutoServicio,2026-12-21 10:53:18
 2026-12-21,1316,COPEC,De los Ríos,Lanco,"Arturo Prat s/n KM 26, Ruta CH 203, Malalhue",-39.53856500907855,-72.5140569008056,97,Gasolina 97,1662.000,$/L,AutoServicio,2026-12-21 10:53:18
-2026-12-21,1316,COPEC,De los Ríos,Lanco,"Arturo Prat s/n KM 26, Ruta CH 203, Malalhue",-39.53856500907855,-72.5140569008056,DI,Petroleo Diesel,1498.000,$/L,AutoServicio,2026-12-06 12:21:27
+2026-12-21,1316,COPEC,De los Ríos,Lanco,"Arturo Prat s/n KM 26, Ruta CH 203, Malalhue",-39.53856500907855,-72.5140569008056,DI,Petroleo Diesel,1496.000,$/L,AutoServicio,2026-12-21 19:20:27
 2026-12-21,1316,COPEC,De los Ríos,Lanco,"Arturo Prat s/n KM 26, Ruta CH 203, Malalhue",-39.53856500907855,-72.5140569008056,KE,Kerosene,1520.000,$/L,AutoServicio,2026-12-21 10:53:18
 2026-12-21,1316,COPEC,De los Ríos,Lanco,"Arturo Prat s/n KM 26, Ruta CH 203, Malalhue",-39.53856500907855,-72.5140569008056,95,Gasolina 95,1633.000,$/L,AutoServicio,2026-12-21 10:53:18
 2026-12-21,1331,Sin Bandera,De los Ríos,Panguipulli,Los Raulíes S/N,-39.847020,-71.943249,93,Gasolina 93,1939.000,$/L,AutoServicio,2026-12-15 18:08:34

@@ -116173,7 +116173,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-21,Metropolitana de Santiago,La Florida,Gasolina 97,1611.08,1583,1671,24
 2026-12-21,Metropolitana de Santiago,La Florida,Diésel,1452.96,1384,1466,25
 2026-12-21,Metropolitana de Santiago,La Florida,Kerosene,1458.53,1116,1496,17
-2026-12-21,Metropolitana de Santiago,La Florida,Gasolina 95,1550.36,1507,1614,25
+2026-12-21,Metropolitana de Santiago,La Florida,Gasolina 95,1550.2,1503,1614,25
 2026-12-21,Metropolitana de Santiago,La Granja,Diésel,1442.4,1431,1450,5
 2026-12-21,Metropolitana de Santiago,La Granja,Kerosene,1481.33,1471,1487,3
 2026-12-21,Metropolitana de Santiago,La Granja,Gasolina 93,1480.75,1473,1496,4
@@ -116396,7 +116396,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-21,De los Ríos,Valdivia,Gasolina 95,1627.16,1615,1633,19
 2026-12-21,De los Ríos,Lanco,Gasolina 93,1590.33,1581,1606,3
 2026-12-21,De los Ríos,Lanco,Gasolina 97,1667,1662,1672,2
-2026-12-21,De los Ríos,Lanco,Diésel,1492.67,1490,1498,3
+2026-12-21,De los Ríos,Lanco,Diésel,1492,1490,1496,3
 2026-12-21,De los Ríos,Lanco,Kerosene,1514.5,1509,1520,2
 2026-12-21,De los Ríos,Lanco,Gasolina 95,1619,1612,1633,3
 2026-12-21,De los Ríos,Los Lagos,Gasolina 93,1593.75,1593,1596,4
