@@ -116596,7 +116596,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-22,Atacama,Copiapó,Gasolina 97,1684.62,1670,1695,21
 2026-12-22,Atacama,Copiapó,Diésel,1554.19,1538,1564,21
 2026-12-22,Atacama,Copiapó,Gasolina 95,1651.43,1636,1656,21
-2026-12-22,Atacama,Copiapó,Kerosene,1483,1425,1512,3
+2026-12-22,Atacama,Copiapó,Kerosene,1512,1512,1512,3
 2026-12-22,Atacama,Caldera,Gasolina 93,1624,1624,1624,2
 2026-12-22,Atacama,Caldera,Gasolina 97,1693.5,1693,1694,2
 2026-12-22,Atacama,Caldera,Diésel,1560,1560,1560,2
@@ -116612,7 +116612,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-22,Atacama,Diego de Almagro,Gasolina 93,1610.67,1610,1611,3
 2026-12-22,Atacama,Diego de Almagro,Gasolina 97,1694.5,1693,1696,2
 2026-12-22,Atacama,Diego de Almagro,Diésel,1552.33,1552,1553,3
-2026-12-22,Atacama,Diego de Almagro,Kerosene,1540,1540,1540,2
+2026-12-22,Atacama,Diego de Almagro,Kerosene,1577,1577,1577,2
 2026-12-22,Atacama,Diego de Almagro,Gasolina 95,1646,1646,1646,3
 2026-12-22,Atacama,Vallenar,Gasolina 93,1639.22,1626,1686,9
 2026-12-22,Atacama,Vallenar,Gasolina 97,1698.88,1691,1700,8
@@ -116666,11 +116666,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-22,Coquimbo,Ovalle,Diésel,1542.6,1528,1559,15
 2026-12-22,Coquimbo,Ovalle,Kerosene,1468.75,1396,1542,4
 2026-12-22,Coquimbo,Ovalle,Gasolina 95,1635.4,1620,1655,15
-2026-12-22,Coquimbo,Combarbalá,Gasolina 93,1604,1604,1604,1
-2026-12-22,Coquimbo,Combarbalá,Gasolina 97,1668,1668,1668,1
+2026-12-22,Coquimbo,Combarbalá,Gasolina 93,1602,1602,1602,1
+2026-12-22,Coquimbo,Combarbalá,Gasolina 97,1663,1663,1663,1
 2026-12-22,Coquimbo,Combarbalá,Diésel,1543,1543,1543,1
 2026-12-22,Coquimbo,Combarbalá,Kerosene,1501,1501,1501,1
-2026-12-22,Coquimbo,Combarbalá,Gasolina 95,1638,1638,1638,1
+2026-12-22,Coquimbo,Combarbalá,Gasolina 95,1635,1635,1635,1
 2026-12-22,Coquimbo,Canela,Gasolina 93,1604.5,1559,1650,2
 2026-12-22,Coquimbo,Canela,Diésel,1527.5,1506,1549,2
 2026-12-22,Coquimbo,Canela,Gasolina 95,1638,1601,1675,2
@@ -117024,7 +117024,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-22,Del Maule,Constitución,Diésel,1490,1489,1491,5
 2026-12-22,Del Maule,Constitución,Kerosene,1430,1370,1490,2
 2026-12-22,Del Maule,Constitución,Gasolina 95,1608,1606,1610,5
-2026-12-22,Del Maule,Maule,Gasolina 93,1570,1570,1570,1
+2026-12-22,Del Maule,Maule,Gasolina 93,1568,1568,1568,1
 2026-12-22,Del Maule,Maule,Gasolina 97,1640,1640,1640,1
 2026-12-22,Del Maule,Maule,Diésel,1480,1480,1480,1
 2026-12-22,Del Maule,Maule,Gasolina 95,1599,1599,1599,1
@@ -117732,7 +117732,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-22,Metropolitana de Santiago,Quinta Normal,Gasolina 97,1546.85,1520,1575,13
 2026-12-22,Metropolitana de Santiago,Quinta Normal,Diésel,1445.6,1425,1469,15
 2026-12-22,Metropolitana de Santiago,Quinta Normal,Gasolina 95,1505.21,1479,1532,14
-2026-12-22,Metropolitana de Santiago,Quinta Normal,Kerosene,1475.45,1452,1512,11
+2026-12-22,Metropolitana de Santiago,Quinta Normal,Kerosene,1471.18,1452,1499,11
 2026-12-22,Metropolitana de Santiago,Recoleta,Gasolina 93,1475.17,1454,1498,12
 2026-12-22,Metropolitana de Santiago,Recoleta,Gasolina 97,1564.7,1545,1583,10
 2026-12-22,Metropolitana de Santiago,Recoleta,Diésel,1452.33,1438,1455,12
@@ -117776,7 +117776,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-22,Metropolitana de Santiago,San José de Maipo,Gasolina 97,1645,1645,1645,2
 2026-12-22,Metropolitana de Santiago,San José de Maipo,Diésel,1437.5,1401,1474,2
 2026-12-22,Metropolitana de Santiago,San José de Maipo,Kerosene,1455.5,1425,1486,2
-2026-12-22,Metropolitana de Santiago,San José de Maipo,Gasolina 95,1549,1507,1591,2
+2026-12-22,Metropolitana de Santiago,San José de Maipo,Gasolina 95,1547,1503,1591,2
 2026-12-22,Metropolitana de Santiago,Colina,Gasolina 93,1558.57,1543,1565,21
 2026-12-22,Metropolitana de Santiago,Colina,Gasolina 97,1658.24,1644,1664,21
 2026-12-22,Metropolitana de Santiago,Colina,Diésel,1500.48,1483,1509,21

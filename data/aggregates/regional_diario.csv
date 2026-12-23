@@ -7444,12 +7444,12 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-22,Atacama,Gasolina 97,1689.3,1670,1702,40
 2026-12-22,Atacama,Diésel,1557.79,1538,1582,42
 2026-12-22,Atacama,Gasolina 95,1656.79,1636,1718,42
-2026-12-22,Atacama,Kerosene,1507.86,1425,1540,7
+2026-12-22,Atacama,Kerosene,1530.86,1491,1577,7
 2026-12-22,Coquimbo,GLP,852,852,852,3
-2026-12-22,Coquimbo,Gasolina 93,1603.73,1554,1650,94
-2026-12-22,Coquimbo,Gasolina 97,1673.61,1636,1723,87
+2026-12-22,Coquimbo,Gasolina 93,1603.71,1554,1650,94
+2026-12-22,Coquimbo,Gasolina 97,1673.55,1636,1723,87
 2026-12-22,Coquimbo,Diésel,1538.06,1492,1563,95
-2026-12-22,Coquimbo,Gasolina 95,1639.17,1596,1686,90
+2026-12-22,Coquimbo,Gasolina 95,1639.13,1596,1686,90
 2026-12-22,Coquimbo,Kerosene,1491.07,1396,1542,27
 2026-12-22,Valparaíso,GLP,788,655,886,4
 2026-12-22,Valparaíso,Gasolina 93,1540.27,1476,1933,214
@@ -7464,7 +7464,7 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-22,Del Libertador Gral. Bernardo O’Higgins,Kerosene,1479.74,1103,1628,74
 2026-12-22,Del Libertador Gral. Bernardo O’Higgins,Gasolina 95,1598.83,1492,1678,130
 2026-12-22,Del Maule,GLP,701.83,625,782,6
-2026-12-22,Del Maule,Gasolina 93,1548.3,1480,1622,168
+2026-12-22,Del Maule,Gasolina 93,1548.29,1480,1622,168
 2026-12-22,Del Maule,Gasolina 97,1620.63,1588,1659,113
 2026-12-22,Del Maule,Diésel,1478.48,1444,1537,171
 2026-12-22,Del Maule,Gasolina 95,1580.49,1515,1642,167
@@ -7503,8 +7503,8 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-22,Metropolitana de Santiago,Gasolina 93,1509.26,1402,1594,598
 2026-12-22,Metropolitana de Santiago,Gasolina 97,1605.8,1487,1693,564
 2026-12-22,Metropolitana de Santiago,Diésel,1460.26,1249,1604,608
-2026-12-22,Metropolitana de Santiago,Kerosene,1456.33,1000,1595,395
-2026-12-22,Metropolitana de Santiago,Gasolina 95,1554.37,1434,1643,602
+2026-12-22,Metropolitana de Santiago,Kerosene,1456.21,1000,1595,395
+2026-12-22,Metropolitana de Santiago,Gasolina 95,1554.36,1434,1643,602
 2026-12-22,De los Ríos,GLP,861,861,861,1
 2026-12-22,De los Ríos,Gasolina 93,1601.74,1579,1939,53
 2026-12-22,De los Ríos,Gasolina 97,1658.96,1640,1677,47
