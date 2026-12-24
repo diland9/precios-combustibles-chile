@@ -7541,23 +7541,23 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-23,Atacama,Gasolina 95,1656.79,1636,1718,42
 2026-12-23,Atacama,Kerosene,1530.86,1491,1577,7
 2026-12-23,Coquimbo,GLP,852,852,852,3
-2026-12-23,Coquimbo,Gasolina 93,1603.79,1554,1650,94
+2026-12-23,Coquimbo,Gasolina 93,1603.78,1554,1650,94
 2026-12-23,Coquimbo,Gasolina 97,1673.93,1636,1723,87
 2026-12-23,Coquimbo,Diésel,1537.72,1463,1563,95
-2026-12-23,Coquimbo,Gasolina 95,1639.36,1596,1686,90
+2026-12-23,Coquimbo,Gasolina 95,1639.34,1596,1686,90
 2026-12-23,Coquimbo,Kerosene,1491.3,1396,1542,27
 2026-12-23,Valparaíso,GLP,788,655,886,4
-2026-12-23,Valparaíso,Gasolina 93,1540.27,1476,1933,214
-2026-12-23,Valparaíso,Diésel,1485.64,1448,1837,215
-2026-12-23,Valparaíso,Kerosene,1457.86,1038,1527,120
-2026-12-23,Valparaíso,Gasolina 95,1583,1522,1663,210
-2026-12-23,Valparaíso,Gasolina 97,1627.34,1564,1702,198
+2026-12-23,Valparaíso,Gasolina 93,1540.37,1476,1933,214
+2026-12-23,Valparaíso,Diésel,1485.18,1419,1837,215
+2026-12-23,Valparaíso,Kerosene,1457.96,1038,1527,120
+2026-12-23,Valparaíso,Gasolina 95,1583.28,1522,1663,210
+2026-12-23,Valparaíso,Gasolina 97,1627.84,1564,1702,198
 2026-12-23,Del Libertador Gral. Bernardo O’Higgins,GLP,704,641,734,4
-2026-12-23,Del Libertador Gral. Bernardo O’Higgins,Gasolina 93,1565.98,1461,1646,130
-2026-12-23,Del Libertador Gral. Bernardo O’Higgins,Gasolina 97,1634.56,1517,1707,105
-2026-12-23,Del Libertador Gral. Bernardo O’Higgins,Diésel,1507.42,1231,1659,130
-2026-12-23,Del Libertador Gral. Bernardo O’Higgins,Kerosene,1480.03,1103,1628,74
-2026-12-23,Del Libertador Gral. Bernardo O’Higgins,Gasolina 95,1599.11,1492,1678,130
+2026-12-23,Del Libertador Gral. Bernardo O’Higgins,Gasolina 93,1566.07,1461,1646,130
+2026-12-23,Del Libertador Gral. Bernardo O’Higgins,Gasolina 97,1635.17,1517,1707,105
+2026-12-23,Del Libertador Gral. Bernardo O’Higgins,Diésel,1506.91,1231,1659,130
+2026-12-23,Del Libertador Gral. Bernardo O’Higgins,Kerosene,1480.09,1103,1628,74
+2026-12-23,Del Libertador Gral. Bernardo O’Higgins,Gasolina 95,1599.4,1492,1678,130
 2026-12-23,Del Maule,GLP,701.83,625,782,6
 2026-12-23,Del Maule,Gasolina 93,1548.29,1480,1622,168
 2026-12-23,Del Maule,Gasolina 97,1620.63,1588,1659,113
@@ -7568,13 +7568,13 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-23,Del Biobío,Kerosene,1446.86,1058,1516,96
 2026-12-23,Del Biobío,Gasolina 93,1542.28,1501,1602,178
 2026-12-23,Del Biobío,Gasolina 95,1577.93,1532,1631,177
-2026-12-23,Del Biobío,Gasolina 97,1613.01,1567,1665,162
+2026-12-23,Del Biobío,Gasolina 97,1613,1567,1665,162
 2026-12-23,Del Biobío,Diésel,1476.97,1441,1591,181
 2026-12-23,De la Araucanía,GLP,704.5,685,724,2
-2026-12-23,De la Araucanía,Gasolina 93,1569.32,1519,1672,145
-2026-12-23,De la Araucanía,Gasolina 97,1634.51,1604,1734,134
-2026-12-23,De la Araucanía,Diésel,1499.72,1456,1604,144
-2026-12-23,De la Araucanía,Gasolina 95,1601.32,1546,1704,145
+2026-12-23,De la Araucanía,Gasolina 93,1569.41,1519,1672,145
+2026-12-23,De la Araucanía,Gasolina 97,1634.76,1604,1756,134
+2026-12-23,De la Araucanía,Diésel,1499.26,1456,1604,144
+2026-12-23,De la Araucanía,Gasolina 95,1601.61,1546,1704,145
 2026-12-23,De la Araucanía,Kerosene,1481.75,1406,1571,75
 2026-12-23,De los Lagos,GLP,798,798,798,1
 2026-12-23,De los Lagos,Gasolina 93,1606.29,1569,1879,130
@@ -7597,7 +7597,7 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-23,Metropolitana de Santiago,GNC,952.5,899,1091,4
 2026-12-23,Metropolitana de Santiago,Gasolina 93,1509.24,1402,1594,598
 2026-12-23,Metropolitana de Santiago,Gasolina 97,1605.8,1487,1693,564
-2026-12-23,Metropolitana de Santiago,Diésel,1460.2,1249,1604,608
+2026-12-23,Metropolitana de Santiago,Diésel,1460.09,1249,1604,608
 2026-12-23,Metropolitana de Santiago,Kerosene,1456.38,1000,1595,395
 2026-12-23,Metropolitana de Santiago,Gasolina 95,1554.34,1434,1643,602
 2026-12-23,De los Ríos,GLP,861,861,861,1
