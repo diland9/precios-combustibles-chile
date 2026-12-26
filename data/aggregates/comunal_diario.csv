@@ -121403,11 +121403,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-25,Del Libertador Gral. Bernardo O’Higgins,San Vicente,Diésel,1484.67,1471,1509,6
 2026-12-25,Del Libertador Gral. Bernardo O’Higgins,San Vicente,Kerosene,1481.33,1478,1483,3
 2026-12-25,Del Libertador Gral. Bernardo O’Higgins,San Vicente,Gasolina 95,1619.33,1587,1628,6
-2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Pichilemu,Gasolina 93,1559.75,1548,1583,4
-2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Pichilemu,Gasolina 97,1638.67,1617,1650,3
-2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Pichilemu,Diésel,1495.5,1479,1512,4
-2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Pichilemu,Kerosene,1507.67,1488,1546,3
-2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Pichilemu,Gasolina 95,1590.25,1572,1606,4
+2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Pichilemu,Gasolina 93,1561.25,1554,1583,4
+2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Pichilemu,Gasolina 97,1649.67,1649,1650,3
+2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Pichilemu,Diésel,1487.25,1479,1512,4
+2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Pichilemu,Kerosene,1509.33,1488,1551,3
+2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Pichilemu,Gasolina 95,1595,1591,1606,4
 2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Litueche,Gasolina 93,1556.67,1550,1563,3
 2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Litueche,Gasolina 97,1639,1617,1650,3
 2026-12-25,Del Libertador Gral. Bernardo O’Higgins,Litueche,Diésel,1469,1458,1491,3
@@ -121537,10 +121537,10 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-25,Del Maule,Linares,Diésel,1432.32,1428,1461,19
 2026-12-25,Del Maule,Linares,Kerosene,1487.47,1305,1584,15
 2026-12-25,Del Maule,Linares,Gasolina 95,1590.68,1567,1607,19
-2026-12-25,Del Maule,Colbún,Gasolina 93,1563.67,1559,1566,3
+2026-12-25,Del Maule,Colbún,Gasolina 93,1566,1566,1566,3
 2026-12-25,Del Maule,Colbún,Gasolina 97,1643,1643,1643,1
-2026-12-25,Del Maule,Colbún,Diésel,1454,1443,1476,3
-2026-12-25,Del Maule,Colbún,Gasolina 95,1600.33,1587,1607,3
+2026-12-25,Del Maule,Colbún,Diésel,1443,1443,1443,3
+2026-12-25,Del Maule,Colbún,Gasolina 95,1607,1607,1607,3
 2026-12-25,Del Maule,Colbún,Kerosene,1436,1378,1494,2
 2026-12-25,Del Maule,Parral,Gasolina 93,1549.64,1535,1568,11
 2026-12-25,Del Maule,Parral,Gasolina 97,1641.75,1609,1659,8
@@ -121634,11 +121634,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-25,Del Biobío,Coronel,Diésel,1458.44,1423,1482,9
 2026-12-25,Del Biobío,Coronel,Kerosene,1463.43,1440,1502,7
 2026-12-25,Del Biobío,Coronel,Gasolina 95,1597.56,1586,1608,9
-2026-12-25,Del Biobío,Florida,Gasolina 93,1552,1552,1552,1
-2026-12-25,Del Biobío,Florida,Gasolina 97,1617,1617,1617,1
-2026-12-25,Del Biobío,Florida,Diésel,1482,1482,1482,1
-2026-12-25,Del Biobío,Florida,Kerosene,1436,1436,1436,1
-2026-12-25,Del Biobío,Florida,Gasolina 95,1585,1585,1585,1
+2026-12-25,Del Biobío,Florida,Gasolina 93,1559,1559,1559,1
+2026-12-25,Del Biobío,Florida,Gasolina 97,1650,1650,1650,1
+2026-12-25,Del Biobío,Florida,Diésel,1449,1449,1449,1
+2026-12-25,Del Biobío,Florida,Kerosene,1442,1442,1442,1
+2026-12-25,Del Biobío,Florida,Gasolina 95,1605,1605,1605,1
 2026-12-25,Del Biobío,Lota,Gasolina 93,1540.75,1540,1541,4
 2026-12-25,Del Biobío,Lota,Gasolina 97,1648.5,1648,1649,4
 2026-12-25,Del Biobío,Lota,Diésel,1439.25,1439,1440,4
@@ -121747,7 +121747,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-25,Del Biobío,Quilleco,Gasolina 95,1578,1578,1578,1
 2026-12-25,Del Biobío,Quilleco,Diésel,1441,1441,1441,1
 2026-12-25,De la Araucanía,Temuco,GLP,721,685,757,2
-2026-12-25,De la Araucanía,Temuco,Gasolina 93,1570.98,1552,1581,43
+2026-12-25,De la Araucanía,Temuco,Gasolina 93,1571,1552,1581,43
 2026-12-25,De la Araucanía,Temuco,Gasolina 97,1659.76,1622,1671,41
 2026-12-25,De la Araucanía,Temuco,Diésel,1468.47,1448,1502,43
 2026-12-25,De la Araucanía,Temuco,Gasolina 95,1617.33,1588,1628,43
