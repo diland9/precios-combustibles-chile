@@ -123222,9 +123222,9 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-26,Del Biobío,Yumbel,Gasolina 95,1604.5,1604,1605,2
 2026-12-26,Del Biobío,Hualqui,Diésel,1479,1477,1481,2
 2026-12-26,Del Biobío,Hualqui,Gasolina 95,1581,1578,1584,2
-2026-12-26,Del Biobío,Antuco,Gasolina 93,1602,1602,1602,1
-2026-12-26,Del Biobío,Antuco,Gasolina 95,1619,1619,1619,1
-2026-12-26,Del Biobío,Antuco,Diésel,1553,1553,1553,1
+2026-12-26,Del Biobío,Antuco,Gasolina 93,1608,1608,1608,1
+2026-12-26,Del Biobío,Antuco,Gasolina 95,1638,1638,1638,1
+2026-12-26,Del Biobío,Antuco,Diésel,1523,1523,1523,1
 2026-12-26,Del Biobío,Santa Juana,Gasolina 93,1552,1552,1552,2
 2026-12-26,Del Biobío,Santa Juana,Gasolina 97,1653,1653,1653,2
 2026-12-26,Del Biobío,Santa Juana,Diésel,1446,1446,1446,2
@@ -123574,11 +123574,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-26,Metropolitana de Santiago,Santiago Centro,Diésel,1428.03,1354,1470,31
 2026-12-26,Metropolitana de Santiago,Santiago Centro,Kerosene,1490.25,1443,1533,20
 2026-12-26,Metropolitana de Santiago,Santiago Centro,Gasolina 95,1560.03,1520,1592,30
-2026-12-26,Metropolitana de Santiago,Ñuñoa,Gasolina 93,1499.56,1466,1556,27
-2026-12-26,Metropolitana de Santiago,Ñuñoa,Gasolina 97,1614.46,1568,1670,26
-2026-12-26,Metropolitana de Santiago,Ñuñoa,Diésel,1429.37,1354,1479,27
-2026-12-26,Metropolitana de Santiago,Ñuñoa,Kerosene,1416.84,1000,1487,19
-2026-12-26,Metropolitana de Santiago,Ñuñoa,Gasolina 95,1555.59,1518,1602,27
+2026-12-26,Metropolitana de Santiago,Ñuñoa,Gasolina 93,1500.07,1466,1556,27
+2026-12-26,Metropolitana de Santiago,Ñuñoa,Gasolina 97,1617.08,1574,1670,26
+2026-12-26,Metropolitana de Santiago,Ñuñoa,Diésel,1426.93,1354,1479,27
+2026-12-26,Metropolitana de Santiago,Ñuñoa,Kerosene,1417.16,1000,1487,19
+2026-12-26,Metropolitana de Santiago,Ñuñoa,Gasolina 95,1557.07,1518,1602,27
 2026-12-26,Metropolitana de Santiago,Cerrillos,Kerosene,1457,1381,1477,6
 2026-12-26,Metropolitana de Santiago,Cerrillos,Gasolina 93,1489.3,1402,1529,10
 2026-12-26,Metropolitana de Santiago,Cerrillos,Gasolina 95,1532.5,1434,1573,10
@@ -123862,11 +123862,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-26,De los Ríos,Paillaco,Diésel,1474.8,1470,1494,5
 2026-12-26,De los Ríos,Paillaco,Kerosene,1504,1504,1504,2
 2026-12-26,De los Ríos,Paillaco,Gasolina 95,1636,1634,1644,5
-2026-12-26,De los Ríos,Panguipulli,Gasolina 93,1673.4,1589,1939,5
-2026-12-26,De los Ríos,Panguipulli,Gasolina 97,1683.25,1666,1694,4
-2026-12-26,De los Ríos,Panguipulli,Diésel,1566.6,1482,1797,5
+2026-12-26,De los Ríos,Panguipulli,Gasolina 93,1663,1589,1939,6
+2026-12-26,De los Ríos,Panguipulli,Gasolina 97,1685.4,1666,1694,5
+2026-12-26,De los Ríos,Panguipulli,Diésel,1556.5,1482,1797,6
 2026-12-26,De los Ríos,Panguipulli,Kerosene,1547,1522,1572,2
-2026-12-26,De los Ríos,Panguipulli,Gasolina 95,1710.4,1634,1973,5
+2026-12-26,De los Ríos,Panguipulli,Gasolina 95,1700.67,1634,1973,6
 2026-12-26,De los Ríos,Futrono,Gasolina 93,1610,1602,1614,3
 2026-12-26,De los Ríos,Futrono,Gasolina 97,1697,1697,1697,2
 2026-12-26,De los Ríos,Futrono,Diésel,1500,1494,1503,3

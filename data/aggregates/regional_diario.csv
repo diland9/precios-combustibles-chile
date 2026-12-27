@@ -7851,10 +7851,10 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-26,Del Maule,Kerosene,1461.93,1074,1584,96
 2026-12-26,Del Biobío,GLP,769,690,844,4
 2026-12-26,Del Biobío,Kerosene,1452.25,1058,1516,96
-2026-12-26,Del Biobío,Gasolina 93,1547.74,1507,1602,177
-2026-12-26,Del Biobío,Gasolina 95,1594.64,1547,1631,177
+2026-12-26,Del Biobío,Gasolina 93,1547.77,1507,1608,177
+2026-12-26,Del Biobío,Gasolina 95,1594.75,1547,1638,177
 2026-12-26,Del Biobío,Gasolina 97,1641.67,1582,1672,162
-2026-12-26,Del Biobío,Diésel,1447.97,1418,1591,181
+2026-12-26,Del Biobío,Diésel,1447.8,1418,1591,181
 2026-12-26,De la Araucanía,GLP,721,685,757,2
 2026-12-26,De la Araucanía,Gasolina 93,1574.8,1525,1672,145
 2026-12-26,De la Araucanía,Gasolina 97,1663.8,1622,1756,134
@@ -7880,17 +7880,17 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-26,Magallanes y de la Antártica Chilena,GLP,601,601,601,1
 2026-12-26,Metropolitana de Santiago,GLP,737.2,590,830,15
 2026-12-26,Metropolitana de Santiago,GNC,952.5,899,1091,4
-2026-12-26,Metropolitana de Santiago,Gasolina 93,1515.52,1402,1576,598
-2026-12-26,Metropolitana de Santiago,Gasolina 97,1636.39,1487,1698,564
-2026-12-26,Metropolitana de Santiago,Diésel,1429.96,1249,1604,608
-2026-12-26,Metropolitana de Santiago,Kerosene,1460.63,1000,1601,395
-2026-12-26,Metropolitana de Santiago,Gasolina 95,1572.48,1434,1635,602
+2026-12-26,Metropolitana de Santiago,Gasolina 93,1515.55,1402,1576,598
+2026-12-26,Metropolitana de Santiago,Gasolina 97,1636.51,1487,1698,564
+2026-12-26,Metropolitana de Santiago,Diésel,1429.85,1249,1604,608
+2026-12-26,Metropolitana de Santiago,Kerosene,1460.64,1000,1601,395
+2026-12-26,Metropolitana de Santiago,Gasolina 95,1572.54,1434,1635,602
 2026-12-26,De los Ríos,GLP,861,861,861,1
-2026-12-26,De los Ríos,Gasolina 93,1606.91,1584,1939,53
-2026-12-26,De los Ríos,Gasolina 97,1689.49,1654,1709,47
-2026-12-26,De los Ríos,Diésel,1499.93,1457,1797,56
+2026-12-26,De los Ríos,Gasolina 93,1606.98,1584,1939,54
+2026-12-26,De los Ríos,Gasolina 97,1689.58,1654,1709,48
+2026-12-26,De los Ríos,Diésel,1500.04,1457,1797,57
 2026-12-26,De los Ríos,Kerosene,1512.9,1482,1572,29
-2026-12-26,De los Ríos,Gasolina 95,1650.96,1612,1973,54
+2026-12-26,De los Ríos,Gasolina 95,1650.98,1612,1973,55
 2026-12-26,Arica y Parinacota,GLP,681.5,625,738,2
 2026-12-26,Arica y Parinacota,Gasolina 93,1626.8,1605,1635,15
 2026-12-26,Arica y Parinacota,Gasolina 97,1703.07,1661,1716,15
