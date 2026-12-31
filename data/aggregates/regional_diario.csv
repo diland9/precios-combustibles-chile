@@ -8196,13 +8196,13 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-30,Antofagasta,GLP,886,886,886,1
 2026-12-30,Antofagasta,Gasolina 93,1643.33,1624,1670,54
 2026-12-30,Antofagasta,Gasolina 97,1724.94,1688,1735,54
-2026-12-30,Antofagasta,Diésel,1530.43,1508,1571,54
+2026-12-30,Antofagasta,Diésel,1530.41,1508,1571,54
 2026-12-30,Antofagasta,Kerosene,1621.67,1566,1659,9
 2026-12-30,Antofagasta,Gasolina 95,1685.31,1657,1703,54
 2026-12-30,Atacama,GLP,895,895,895,1
-2026-12-30,Atacama,Gasolina 93,1629.07,1607,1686,42
+2026-12-30,Atacama,Gasolina 93,1629.05,1607,1686,42
 2026-12-30,Atacama,Gasolina 97,1718.83,1670,1734,40
-2026-12-30,Atacama,Diésel,1527.81,1505,1582,42
+2026-12-30,Atacama,Diésel,1527.79,1505,1582,42
 2026-12-30,Atacama,Gasolina 95,1673.95,1640,1718,42
 2026-12-30,Atacama,Kerosene,1543.71,1518,1583,7
 2026-12-30,Coquimbo,GLP,886,886,886,3
@@ -8214,7 +8214,7 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-30,Valparaíso,GLP,788,655,886,4
 2026-12-30,Valparaíso,Gasolina 93,1546.06,1479,1929,215
 2026-12-30,Valparaíso,Diésel,1452.2,1415,1803,215
-2026-12-30,Valparaíso,Kerosene,1467.98,1317,1527,120
+2026-12-30,Valparaíso,Kerosene,1468.19,1317,1527,120
 2026-12-30,Valparaíso,Gasolina 95,1600.83,1533,1642,210
 2026-12-30,Valparaíso,Gasolina 97,1657.6,1597,1685,198
 2026-12-30,Del Libertador Gral. Bernardo O’Higgins,GLP,715.25,641,756,4
@@ -8231,15 +8231,15 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-30,Del Maule,Kerosene,1463.09,1074,1584,96
 2026-12-30,Del Biobío,GLP,769,690,844,4
 2026-12-30,Del Biobío,Kerosene,1452.52,1058,1516,96
-2026-12-30,Del Biobío,Gasolina 93,1547.98,1507,1608,177
-2026-12-30,Del Biobío,Gasolina 95,1595.51,1551,1638,177
+2026-12-30,Del Biobío,Gasolina 93,1547.89,1507,1608,177
+2026-12-30,Del Biobío,Gasolina 95,1595.5,1551,1638,177
 2026-12-30,Del Biobío,Gasolina 97,1643.04,1599,1672,162
-2026-12-30,Del Biobío,Diésel,1446.69,1418,1591,181
+2026-12-30,Del Biobío,Diésel,1445.96,1418,1523,181
 2026-12-30,De la Araucanía,GLP,721,685,757,2
 2026-12-30,De la Araucanía,Gasolina 93,1575.01,1525,1672,145
-2026-12-30,De la Araucanía,Gasolina 97,1664.7,1622,1756,134
+2026-12-30,De la Araucanía,Gasolina 97,1664.69,1622,1756,134
 2026-12-30,De la Araucanía,Diésel,1469.79,1423,1604,145
-2026-12-30,De la Araucanía,Gasolina 95,1619.55,1565,1704,145
+2026-12-30,De la Araucanía,Gasolina 95,1619.54,1565,1704,145
 2026-12-30,De la Araucanía,Kerosene,1487.37,1412,1571,75
 2026-12-30,De los Lagos,GLP,848,848,848,1
 2026-12-30,De los Lagos,Gasolina 93,1611.56,1575,1886,130
@@ -8247,11 +8247,11 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-30,De los Lagos,Diésel,1514.68,1482,1785,132
 2026-12-30,De los Lagos,Kerosene,1528.79,1408,1755,75
 2026-12-30,De los Lagos,Gasolina 95,1653.79,1614,1839,131
-2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Gasolina 93,1634.09,935,1787,22
-2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Gasolina 97,1750.16,1717,1851,19
-2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Diésel,1623.35,1546,1767,23
+2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Gasolina 93,1634.36,935,1787,22
+2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Gasolina 97,1751.84,1717,1851,19
+2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Diésel,1621.87,1546,1767,23
 2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Kerosene,1601.31,1562,1646,16
-2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Gasolina 95,1714.71,1669,1851,21
+2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Gasolina 95,1715.62,1669,1851,21
 2026-12-30,Magallanes y de la Antártica Chilena,GNC,419.2,408,458,5
 2026-12-30,Magallanes y de la Antártica Chilena,Gasolina 93,1652.32,1596,1845,28
 2026-12-30,Magallanes y de la Antártica Chilena,Diésel,1609.61,1562,1761,28
@@ -8267,8 +8267,8 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-30,Metropolitana de Santiago,Gasolina 95,1573.19,1434,1648,601
 2026-12-30,De los Ríos,GLP,861,861,861,1
 2026-12-30,De los Ríos,Gasolina 93,1606.96,1584,1939,54
-2026-12-30,De los Ríos,Gasolina 97,1689.58,1654,1709,48
-2026-12-30,De los Ríos,Diésel,1498.28,1457,1797,57
+2026-12-30,De los Ríos,Gasolina 97,1689.63,1654,1709,48
+2026-12-30,De los Ríos,Diésel,1498.32,1457,1797,57
 2026-12-30,De los Ríos,Kerosene,1512.9,1482,1572,29
 2026-12-30,De los Ríos,Gasolina 95,1651.73,1630,1973,55
 2026-12-30,Arica y Parinacota,GLP,681.5,625,738,2
@@ -8278,8 +8278,8 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2026-12-30,Arica y Parinacota,Gasolina 95,1664.06,1628,1676,17
 2026-12-30,Arica y Parinacota,Kerosene,1644,1644,1644,1
 2026-12-30,Ñuble,GLP,826,826,826,1
-2026-12-30,Ñuble,Gasolina 93,1544.56,1518,1592,77
-2026-12-30,Ñuble,Gasolina 97,1638.53,1593,1667,58
-2026-12-30,Ñuble,Diésel,1444.27,1416,1595,77
-2026-12-30,Ñuble,Kerosene,1447.85,1060,1499,41
-2026-12-30,Ñuble,Gasolina 95,1591.95,1551,1629,77
+2026-12-30,Ñuble,Gasolina 93,1544.64,1518,1592,77
+2026-12-30,Ñuble,Gasolina 97,1639.09,1610,1667,58
+2026-12-30,Ñuble,Diésel,1443.84,1416,1595,77
+2026-12-30,Ñuble,Kerosene,1448,1060,1499,41
+2026-12-30,Ñuble,Gasolina 95,1592.19,1551,1629,77

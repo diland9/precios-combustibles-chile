@@ -128477,7 +128477,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-30,Antofagasta,Antofagasta,Gasolina 95,1684.94,1657,1703,32
 2026-12-30,Antofagasta,Taltal,Gasolina 93,1635.33,1632,1637,3
 2026-12-30,Antofagasta,Taltal,Gasolina 97,1720.67,1720,1722,3
-2026-12-30,Antofagasta,Taltal,Diésel,1529.33,1528,1531,3
+2026-12-30,Antofagasta,Taltal,Diésel,1529,1528,1531,3
 2026-12-30,Antofagasta,Taltal,Kerosene,1566,1566,1566,1
 2026-12-30,Antofagasta,Taltal,Gasolina 95,1679,1679,1679,3
 2026-12-30,Antofagasta,Calama,Gasolina 93,1649.58,1637,1652,12
@@ -128521,9 +128521,9 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-30,Atacama,Chañaral,Gasolina 97,1717,1717,1717,4
 2026-12-30,Atacama,Chañaral,Diésel,1527.5,1527,1529,4
 2026-12-30,Atacama,Chañaral,Gasolina 95,1674,1674,1674,4
-2026-12-30,Atacama,Diego de Almagro,Gasolina 93,1616.67,1616,1617,3
+2026-12-30,Atacama,Diego de Almagro,Gasolina 93,1616.33,1616,1617,3
 2026-12-30,Atacama,Diego de Almagro,Gasolina 97,1726.5,1725,1728,2
-2026-12-30,Atacama,Diego de Almagro,Diésel,1518.67,1518,1519,3
+2026-12-30,Atacama,Diego de Almagro,Diésel,1518.33,1518,1519,3
 2026-12-30,Atacama,Diego de Almagro,Kerosene,1583,1583,1583,2
 2026-12-30,Atacama,Diego de Almagro,Gasolina 95,1665,1665,1665,3
 2026-12-30,Atacama,Vallenar,Gasolina 93,1644.56,1632,1686,9
@@ -128644,7 +128644,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-30,Valparaíso,Quillota,Gasolina 93,1547,1537,1552,15
 2026-12-30,Valparaíso,Quillota,Gasolina 97,1659,1649,1664,15
 2026-12-30,Valparaíso,Quillota,Diésel,1440,1429,1444,15
-2026-12-30,Valparaíso,Quillota,Kerosene,1430,1418,1437,6
+2026-12-30,Valparaíso,Quillota,Kerosene,1434.17,1418,1461,6
 2026-12-30,Valparaíso,Quillota,Gasolina 95,1604,1594,1609,15
 2026-12-30,Valparaíso,Los Andes,Gasolina 93,1559.64,1551,1564,11
 2026-12-30,Valparaíso,Los Andes,Gasolina 97,1663.6,1636,1672,10
@@ -129147,11 +129147,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-30,Del Biobío,Cabrero,Diésel,1436.57,1434,1437,7
 2026-12-30,Del Biobío,Cabrero,Gasolina 95,1602.33,1598,1608,6
 2026-12-30,Del Biobío,Cabrero,Kerosene,1477,1477,1477,1
-2026-12-30,Del Biobío,Laja,Gasolina 93,1566.33,1561,1577,3
+2026-12-30,Del Biobío,Laja,Gasolina 93,1561,1561,1561,3
 2026-12-30,Del Biobío,Laja,Gasolina 97,1653,1653,1653,2
-2026-12-30,Del Biobío,Laja,Diésel,1502.33,1458,1591,3
+2026-12-30,Del Biobío,Laja,Diésel,1458,1458,1458,3
 2026-12-30,Del Biobío,Laja,Kerosene,1450,1450,1450,1
-2026-12-30,Del Biobío,Laja,Gasolina 95,1604.67,1604,1606,3
+2026-12-30,Del Biobío,Laja,Gasolina 95,1604,1604,1604,3
 2026-12-30,Del Biobío,Mulchén,Gasolina 93,1566.67,1566,1568,3
 2026-12-30,Del Biobío,Mulchén,Gasolina 97,1652,1652,1652,3
 2026-12-30,Del Biobío,Mulchén,Diésel,1461.67,1461,1463,3
@@ -129167,7 +129167,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-30,Del Biobío,Santa Bárbara,Diésel,1458,1458,1458,2
 2026-12-30,Del Biobío,Santa Bárbara,Kerosene,1450,1450,1450,2
 2026-12-30,Del Biobío,Santa Bárbara,Gasolina 95,1609,1609,1609,2
-2026-12-30,Del Biobío,Tucapel,Gasolina 93,1555.5,1555,1556,2
+2026-12-30,Del Biobío,Tucapel,Gasolina 93,1555,1555,1555,2
 2026-12-30,Del Biobío,Tucapel,Gasolina 97,1650,1650,1650,2
 2026-12-30,Del Biobío,Tucapel,Diésel,1444,1444,1444,2
 2026-12-30,Del Biobío,Tucapel,Gasolina 95,1604,1604,1604,2
@@ -129193,9 +129193,9 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-30,Del Biobío,Quilleco,Diésel,1441,1441,1441,1
 2026-12-30,De la Araucanía,Temuco,GLP,721,685,757,2
 2026-12-30,De la Araucanía,Temuco,Gasolina 93,1571.23,1552,1581,43
-2026-12-30,De la Araucanía,Temuco,Gasolina 97,1660.37,1622,1671,41
+2026-12-30,De la Araucanía,Temuco,Gasolina 97,1660.34,1622,1670,41
 2026-12-30,De la Araucanía,Temuco,Diésel,1470.02,1448,1554,43
-2026-12-30,De la Araucanía,Temuco,Gasolina 95,1617.63,1588,1627,43
+2026-12-30,De la Araucanía,Temuco,Gasolina 95,1617.6,1588,1627,43
 2026-12-30,De la Araucanía,Temuco,Kerosene,1491.12,1474,1496,26
 2026-12-30,De la Araucanía,Carahue,Gasolina 93,1565.5,1559,1583,4
 2026-12-30,De la Araucanía,Carahue,Gasolina 97,1667.25,1661,1684,4
@@ -129473,11 +129473,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Río Ibáñez,Diésel,1651,1648,1654,2
 2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Río Ibáñez,Gasolina 95,1737,1727,1747,2
 2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Río Ibáñez,Kerosene,1605.5,1599,1612,2
-2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Aysén,Gasolina 93,1638,1623,1677,4
-2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Aysén,Gasolina 97,1725.5,1717,1745,4
-2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Aysén,Diésel,1574.75,1546,1653,4
+2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Aysén,Gasolina 93,1639.5,1623,1683,4
+2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Aysén,Gasolina 97,1733.5,1717,1777,4
+2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Aysén,Diésel,1566.25,1546,1619,4
 2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Aysén,Kerosene,1566,1566,1566,2
-2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Aysén,Gasolina 95,1680.5,1669,1709,4
+2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Aysén,Gasolina 95,1685.25,1669,1728,4
 2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,O’Higgins,Diésel,1767,1767,1767,1
 2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,O’Higgins,Gasolina 95,1851,1851,1851,1
 2026-12-30,Aysén del Gral. Carlos Ibáñez del Campo,Cochrane,Gasolina 93,1343.5,935,1752,2
@@ -129617,7 +129617,7 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-30,Metropolitana de Santiago,Maipú,Gasolina 95,1533.89,1502,1629,37
 2026-12-30,Metropolitana de Santiago,Pedro Aguirre Cerda,Gasolina 93,1520.57,1501,1569,7
 2026-12-30,Metropolitana de Santiago,Pedro Aguirre Cerda,Gasolina 97,1644,1607,1694,7
-2026-12-30,Metropolitana de Santiago,Pedro Aguirre Cerda,Diésel,1420.57,1398,1428,7
+2026-12-30,Metropolitana de Santiago,Pedro Aguirre Cerda,Diésel,1420.43,1398,1428,7
 2026-12-30,Metropolitana de Santiago,Pedro Aguirre Cerda,Kerosene,1401.6,1129,1487,5
 2026-12-30,Metropolitana de Santiago,Pedro Aguirre Cerda,Gasolina 95,1580.43,1546,1631,7
 2026-12-30,Metropolitana de Santiago,Peñalolén,Diésel,1431.65,1401,1468,20
@@ -129829,8 +129829,8 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-30,De los Ríos,Futrono,Kerosene,1524,1524,1524,1
 2026-12-30,De los Ríos,Futrono,Gasolina 95,1652.67,1644,1657,3
 2026-12-30,De los Ríos,La Unión,Gasolina 93,1604.67,1602,1610,6
-2026-12-30,De los Ríos,La Unión,Gasolina 97,1691.67,1688,1696,6
-2026-12-30,De los Ríos,La Unión,Diésel,1499,1494,1502,6
+2026-12-30,De los Ríos,La Unión,Gasolina 97,1692,1688,1696,6
+2026-12-30,De los Ríos,La Unión,Diésel,1499.33,1494,1502,6
 2026-12-30,De los Ríos,La Unión,Gasolina 95,1648,1644,1652,6
 2026-12-30,De los Ríos,La Unión,Kerosene,1519,1519,1519,3
 2026-12-30,De los Ríos,Río Bueno,Gasolina 93,1602.5,1602,1603,4
@@ -129900,11 +129900,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2026-12-30,Ñuble,Quirihue,Diésel,1456,1456,1456,2
 2026-12-30,Ñuble,Quirihue,Kerosene,1458,1458,1458,1
 2026-12-30,Ñuble,Quirihue,Gasolina 95,1610,1610,1610,2
-2026-12-30,Ñuble,San Carlos,Gasolina 93,1549.38,1523,1568,8
-2026-12-30,Ñuble,San Carlos,Gasolina 97,1640.43,1593,1660,7
-2026-12-30,Ñuble,San Carlos,Diésel,1442.63,1419,1457,8
-2026-12-30,Ñuble,San Carlos,Gasolina 95,1596.5,1563,1616,8
-2026-12-30,Ñuble,San Carlos,Kerosene,1419.67,1340,1464,3
+2026-12-30,Ñuble,San Carlos,Gasolina 93,1550.13,1529,1568,8
+2026-12-30,Ñuble,San Carlos,Gasolina 97,1645,1625,1660,7
+2026-12-30,Ñuble,San Carlos,Diésel,1438.5,1419,1457,8
+2026-12-30,Ñuble,San Carlos,Gasolina 95,1598.88,1578,1616,8
+2026-12-30,Ñuble,San Carlos,Kerosene,1421.67,1340,1464,3
 2026-12-30,Ñuble,Yungay,Gasolina 93,1553.75,1541,1592,4
 2026-12-30,Ñuble,Yungay,Gasolina 97,1642,1642,1642,2
 2026-12-30,Ñuble,Yungay,Diésel,1466.5,1455,1494,4
