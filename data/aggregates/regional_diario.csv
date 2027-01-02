@@ -8452,15 +8452,15 @@ fecha,region,combustible,precio_promedio,precio_min,precio_max,n_registros
 2027-01-01,Metropolitana de Santiago,GNC,952.5,899,1091,4
 2027-01-01,Metropolitana de Santiago,Gasolina 93,1515.99,1402,1583,597
 2027-01-01,Metropolitana de Santiago,Gasolina 97,1637.61,1487,1713,564
-2027-01-01,Metropolitana de Santiago,Diésel,1428.29,1249,1604,608
+2027-01-01,Metropolitana de Santiago,Diésel,1428.32,1249,1604,609
 2027-01-01,Metropolitana de Santiago,Kerosene,1477.86,1000,1626,394
-2027-01-01,Metropolitana de Santiago,Gasolina 95,1573.27,1434,1648,602
+2027-01-01,Metropolitana de Santiago,Gasolina 95,1573.25,1434,1648,603
 2027-01-01,De los Ríos,GLP,861,861,861,1
-2027-01-01,De los Ríos,Gasolina 93,1607.09,1584,1939,54
+2027-01-01,De los Ríos,Gasolina 93,1607.31,1584,1939,54
 2027-01-01,De los Ríos,Gasolina 97,1690.27,1654,1709,48
-2027-01-01,De los Ríos,Diésel,1498.21,1457,1797,57
+2027-01-01,De los Ríos,Diésel,1498.26,1457,1797,57
 2027-01-01,De los Ríos,Kerosene,1526.97,1490,1553,29
-2027-01-01,De los Ríos,Gasolina 95,1652.11,1630,1973,55
+2027-01-01,De los Ríos,Gasolina 95,1652.31,1630,1973,55
 2027-01-01,Arica y Parinacota,GLP,681.5,625,738,2
 2027-01-01,Arica y Parinacota,Gasolina 93,1626.8,1605,1635,15
 2027-01-01,Arica y Parinacota,Gasolina 97,1703.07,1661,1716,15

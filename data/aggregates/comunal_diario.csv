@@ -132505,9 +132505,9 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2027-01-01,Metropolitana de Santiago,Puente Alto,GNC,914,914,914,1
 2027-01-01,Metropolitana de Santiago,Santiago Centro,Gasolina 93,1506.93,1465,1524,30
 2027-01-01,Metropolitana de Santiago,Santiago Centro,Gasolina 97,1624.41,1573,1665,29
-2027-01-01,Metropolitana de Santiago,Santiago Centro,Diésel,1426,1354,1453,31
+2027-01-01,Metropolitana de Santiago,Santiago Centro,Diésel,1426.71,1354,1453,31
 2027-01-01,Metropolitana de Santiago,Santiago Centro,Kerosene,1504.8,1450,1532,20
-2027-01-01,Metropolitana de Santiago,Santiago Centro,Gasolina 95,1560.7,1520,1592,30
+2027-01-01,Metropolitana de Santiago,Santiago Centro,Gasolina 95,1560.83,1520,1592,30
 2027-01-01,Metropolitana de Santiago,Ñuñoa,Gasolina 93,1501.77,1475,1556,26
 2027-01-01,Metropolitana de Santiago,Ñuñoa,Gasolina 97,1618.23,1590,1670,26
 2027-01-01,Metropolitana de Santiago,Ñuñoa,Diésel,1424.37,1354,1479,27
@@ -132605,8 +132605,8 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2027-01-01,Metropolitana de Santiago,Peñalolén,Gasolina 97,1660.59,1610,1670,17
 2027-01-01,Metropolitana de Santiago,Providencia,Gasolina 93,1520.16,1478,1554,25
 2027-01-01,Metropolitana de Santiago,Providencia,Gasolina 97,1639.04,1606,1664,25
-2027-01-01,Metropolitana de Santiago,Providencia,Diésel,1444.12,1354,1468,26
-2027-01-01,Metropolitana de Santiago,Providencia,Gasolina 95,1568.38,1527,1598,26
+2027-01-01,Metropolitana de Santiago,Providencia,Diésel,1445.27,1384,1468,26
+2027-01-01,Metropolitana de Santiago,Providencia,Gasolina 95,1568.92,1541,1598,26
 2027-01-01,Metropolitana de Santiago,Providencia,Kerosene,1505.57,1480,1512,14
 2027-01-01,Metropolitana de Santiago,Pudahuel,Gasolina 93,1538.89,1488,1574,9
 2027-01-01,Metropolitana de Santiago,Pudahuel,Gasolina 97,1645,1574,1696,9
@@ -132654,9 +132654,9 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2027-01-01,Metropolitana de Santiago,Vitacura,Gasolina 95,1614.95,1577,1630,22
 2027-01-01,Metropolitana de Santiago,Puente Alto,Gasolina 93,1494.97,1465,1539,29
 2027-01-01,Metropolitana de Santiago,Puente Alto,Gasolina 97,1644.63,1608,1678,27
-2027-01-01,Metropolitana de Santiago,Puente Alto,Diésel,1376.6,1340,1432,30
+2027-01-01,Metropolitana de Santiago,Puente Alto,Diésel,1376.8,1340,1432,30
 2027-01-01,Metropolitana de Santiago,Puente Alto,Kerosene,1509.14,1478,1517,22
-2027-01-01,Metropolitana de Santiago,Puente Alto,Gasolina 95,1546.17,1508,1611,30
+2027-01-01,Metropolitana de Santiago,Puente Alto,Gasolina 95,1546.63,1508,1611,30
 2027-01-01,Metropolitana de Santiago,Pirque,Gasolina 93,1523.5,1517,1530,2
 2027-01-01,Metropolitana de Santiago,Pirque,Gasolina 97,1678,1678,1678,2
 2027-01-01,Metropolitana de Santiago,Pirque,Diésel,1380,1380,1380,3
@@ -132738,9 +132738,9 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2027-01-01,Metropolitana de Santiago,Padre Hurtado,Gasolina 95,1542.2,1527,1551,5
 2027-01-01,Metropolitana de Santiago,Peñaflor,Gasolina 93,1515.85,1495,1572,13
 2027-01-01,Metropolitana de Santiago,Peñaflor,Gasolina 97,1609.75,1595,1619,12
-2027-01-01,Metropolitana de Santiago,Peñaflor,Diésel,1429.93,1351,1604,14
+2027-01-01,Metropolitana de Santiago,Peñaflor,Diésel,1427.2,1351,1604,15
 2027-01-01,Metropolitana de Santiago,Peñaflor,Kerosene,1480.29,1354,1517,7
-2027-01-01,Metropolitana de Santiago,Peñaflor,Gasolina 95,1549.43,1512,1603,14
+2027-01-01,Metropolitana de Santiago,Peñaflor,Gasolina 95,1548.13,1512,1603,15
 2027-01-01,Metropolitana de Santiago,Cerro Navia,Gasolina 93,1494.67,1491,1499,3
 2027-01-01,Metropolitana de Santiago,Cerro Navia,Diésel,1419,1405,1430,3
 2027-01-01,Metropolitana de Santiago,Cerro Navia,Kerosene,1489,1472,1506,2
@@ -132773,11 +132773,11 @@ fecha,region,comuna,combustible,precio_promedio,precio_min,precio_max,n_registro
 2027-01-01,De los Ríos,Valdivia,Diésel,1498.1,1483,1531,20
 2027-01-01,De los Ríos,Valdivia,Kerosene,1517.08,1490,1547,13
 2027-01-01,De los Ríos,Valdivia,Gasolina 95,1645.21,1630,1652,19
-2027-01-01,De los Ríos,Lanco,Gasolina 93,1595,1587,1611,3
+2027-01-01,De los Ríos,Lanco,Gasolina 93,1599,1587,1611,3
 2027-01-01,De los Ríos,Lanco,Gasolina 97,1699.5,1694,1705,2
-2027-01-01,De los Ríos,Lanco,Diésel,1459,1457,1463,3
+2027-01-01,De los Ríos,Lanco,Diésel,1460,1457,1463,3
 2027-01-01,De los Ríos,Lanco,Kerosene,1520.5,1490,1551,2
-2027-01-01,De los Ríos,Lanco,Gasolina 95,1638,1631,1652,3
+2027-01-01,De los Ríos,Lanco,Gasolina 95,1641.67,1631,1652,3
 2027-01-01,De los Ríos,Los Lagos,Gasolina 93,1599.5,1599,1601,4
 2027-01-01,De los Ríos,Los Lagos,Gasolina 97,1693,1693,1693,3
 2027-01-01,De los Ríos,Los Lagos,Diésel,1477.75,1477,1480,4
